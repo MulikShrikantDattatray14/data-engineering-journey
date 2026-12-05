@@ -1,0 +1,94 @@
+{
+  "asOf": "2026-12-05",
+  "start": "2026-12-06",
+  "end": "2027-01-14",
+  "missionDay": 5,
+  "revisionTracked": 59,
+  "revisionIndexed": 20,
+  "joinCompleted": 11,
+  "joinTotal": 16,
+  "subjects": [
+    {
+      "name": "SQL",
+      "repo": "SQL-Mastery",
+      "status": "JOIN teaching 11/16; J012-B fresh independent implementation pending"
+    },
+    {
+      "name": "Python",
+      "repo": "Python-Mastery",
+      "status": "Baseline diagnostic pending"
+    },
+    {
+      "name": "Data Modelling / DBMS",
+      "repo": "Data-Modelling-Mastery",
+      "status": "Baseline diagnostic pending"
+    }
+  ],
+  "days": [
+    {
+      "date": "2026-12-06",
+      "day": 1,
+      "targets": [
+        {
+          "subject": "SQL",
+          "minutes": 127.5,
+          "task": "Weakness recall R041/R043/R056/R058/R059; fresh J012-B practical assessment; continue JOINs if time permits",
+          "status": "planned",
+          "actualMinutes": null
+        },
+        {
+          "subject": "Python",
+          "minutes": 75,
+          "task": "Baseline diagnostic: types, collections and control flow",
+          "status": "planned",
+          "actualMinutes": null
+        },
+        {
+          "subject": "Data Modelling / DBMS",
+          "minutes": 52.5,
+          "task": "Baseline diagnostic: keys, grain and cardinality",
+          "status": "planned",
+          "actualMinutes": null
+        }
+      ]
+    }
+  ],
+  "gaps": [
+    "R001–R039 individual backfill",
+    "PNP 205 classification; BossCoder 126 reported inventory verification",
+    "Python and modelling source audits",
+    "Independent J012-B implementation and delayed retention"
+  ],
+  "scores": [
+    [
+      "J010-C",
+      9.5
+    ],
+    [
+      "J010-D",
+      9
+    ],
+    [
+      "J011-B",
+      9
+    ],
+    [
+      "J011-C",
+      9
+    ],
+    [
+      "J011-D",
+      9.25
+    ],
+    [
+      "J012-A",
+      7
+    ]
+  ],
+  "priorities": [
+    "R041 — CTE grouping key projection",
+    "R043/R057 — missing aggregates and COALESCE",
+    "R056 — SUM vs arithmetic NULL",
+    "R058/R059 — combination grain and fan-out"
+  ]
+}

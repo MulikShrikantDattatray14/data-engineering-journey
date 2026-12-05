@@ -7,6 +7,8 @@ I have around two years of software engineering experience with the MERN stack. 
 > **Goal:** Prepare for competitive Data Engineering and Data Platform roles in India, including aspirational ₹30–40 LPA total-compensation opportunities. This is a preparation goal, not a guaranteed outcome.
 
 ## Start here
+- **[Mission 180 — current command center](MISSION-180-DASHBOARD.md)** — current career-transition tracking; older schedules below are historical.
+- [Interactive Mission 180 dashboard](dashboard/mission180.html) (open locally or through enabled GitHub Pages).
 - **[Data Engineering Progress Dashboard — interactive website](dashboard/README.md)** (live tracking from both public repos; GitHub Pages activation may be required)
 - **[Nov 6–9 Diwali holiday sprint — SQL, Python and Bosscoder checkpoints](DIWALI-HOLIDAY-SPRINT-NOV-6-9.md)**
 - **[November 22 source-completion sprint: 205 SQL questions + 80 Python PDF pages](SPRINT-NOV-22.md)**
