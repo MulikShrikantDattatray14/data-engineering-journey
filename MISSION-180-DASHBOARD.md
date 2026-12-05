@@ -16,9 +16,9 @@
 ## Day 1 — 2026-12-06 (Sunday)
 | Track | Planned minutes | Target | Actual | Status |
 |---|---:|---|---|---|
-| SQL | 127.5 | Weakness recall R041/R043/R056/R058/R059; fresh J012-B practical assessment; continue JOINs if time permits | Unlogged | Planned |
-| Python | 75 | Baseline diagnostic: types, collections and control flow | Unlogged | Planned |
-| Data Modelling / DBMS | 52.5 | Baseline diagnostic: keys, grain and cardinality | Unlogged | Planned |
+| SQL | 127.5 | Active recall R041/R043/R056/R058/R059 (25m); Fresh J012-B independent practical assessment (45m); Duplicate diagnosis and DISTINCT traps (30m); Begin semi/anti joins if ready (20m); Review and sync (7.5m) | Unlogged | Planned |
+| Python | 75 | Baseline diagnostic (15m); Variables, types, dynamic typing, conversion (20m); Collections and control flow diagnostic/practice (20m); Independent coding (15m); Review and sync (5m) | Unlogged | Planned |
+| Data Modelling / DBMS | 52.5 | DBMS/RDBMS fundamentals (12.5m); Entities, attributes and relationships (15m); Keys, grain and cardinality diagnostic (10m); Small modelling challenge (10m); Review and sync (5m) | Unlogged | Planned |
 Total 255 minutes. Targets are coach-selected proposals; no completion claimed.
 
 ## Evidence
@@ -42,3 +42,6 @@ Total 255 minutes. Targets are coach-selected proposals; no completion claimed.
 
 ## Operating rules
 Update the dated targets, actual time, evidence, scores, revision results, next checkpoint and JSON after substantive learning during active sessions. Subject repositories remain canonical for detailed notes and attempts; this dashboard links them. Never infer mastery or actual time from commits. Do not publish sensitive job application data. Add future subject tracks and project/interview evidence as introduced. Existing daily audit is read-only.
+
+### Progressive index and time tracking
+After each substantive concept or assessment, update subject concept index, notes, practice and revision evidence, and central dashboard. Record actual focused minutes only from learner reports or explicit timing evidence; otherwise leave unlogged. Verify commits and readback. The daily audit is read-only; do not assume background sync. Targets are adaptive timeboxes, not guaranteed completions.

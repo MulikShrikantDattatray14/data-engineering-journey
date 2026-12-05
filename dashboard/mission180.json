@@ -32,23 +32,44 @@
         {
           "subject": "SQL",
           "minutes": 127.5,
-          "task": "Weakness recall R041/R043/R056/R058/R059; fresh J012-B practical assessment; continue JOINs if time permits",
+          "task": "Active recall R041/R043/R056/R058/R059 (25m); Fresh J012-B independent practical assessment (45m); Duplicate diagnosis and DISTINCT traps (30m); Begin semi/anti joins if ready (20m); Review and sync (7.5m)",
           "status": "planned",
-          "actualMinutes": null
+          "actualMinutes": null,
+          "subtasks": [
+            "Active recall R041/R043/R056/R058/R059 (25m)",
+            "Fresh J012-B independent practical assessment (45m)",
+            "Duplicate diagnosis and DISTINCT traps (30m)",
+            "Begin semi/anti joins if ready (20m)",
+            "Review and sync (7.5m)"
+          ]
         },
         {
           "subject": "Python",
           "minutes": 75,
-          "task": "Baseline diagnostic: types, collections and control flow",
+          "task": "Baseline diagnostic (15m); Variables, types, dynamic typing, conversion (20m); Collections and control flow diagnostic/practice (20m); Independent coding (15m); Review and sync (5m)",
           "status": "planned",
-          "actualMinutes": null
+          "actualMinutes": null,
+          "subtasks": [
+            "Baseline diagnostic (15m)",
+            "Variables, types, dynamic typing, conversion (20m)",
+            "Collections and control flow diagnostic/practice (20m)",
+            "Independent coding (15m)",
+            "Review and sync (5m)"
+          ]
         },
         {
           "subject": "Data Modelling / DBMS",
           "minutes": 52.5,
-          "task": "Baseline diagnostic: keys, grain and cardinality",
+          "task": "DBMS/RDBMS fundamentals (12.5m); Entities, attributes and relationships (15m); Keys, grain and cardinality diagnostic (10m); Small modelling challenge (10m); Review and sync (5m)",
           "status": "planned",
-          "actualMinutes": null
+          "actualMinutes": null,
+          "subtasks": [
+            "DBMS/RDBMS fundamentals (12.5m)",
+            "Entities, attributes and relationships (15m)",
+            "Keys, grain and cardinality diagnostic (10m)",
+            "Small modelling challenge (10m)",
+            "Review and sync (5m)"
+          ]
         }
       ]
     }
