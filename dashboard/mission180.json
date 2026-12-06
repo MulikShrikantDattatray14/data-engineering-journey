@@ -11,17 +11,17 @@
     {
       "name": "SQL",
       "repo": "SQL-Mastery",
-      "status": "JOIN teaching 13/16; J014-A non-equi join next"
+      "status": "JOIN teaching 13/16; J014-C next"
     },
     {
       "name": "Python",
       "repo": "Python-Mastery",
-      "status": "Baseline diagnostic pending"
+      "status": "Restart F01 absolute zero; curriculum V2 source audit pending"
     },
     {
       "name": "Data Modelling / DBMS",
       "repo": "Data-Modelling-Mastery",
-      "status": "Baseline diagnostic pending"
+      "status": "Foundation assessment next"
     }
   ],
   "days": [
@@ -42,7 +42,7 @@
             "Begin semi/anti joins if ready (20m)",
             "Review and sync (7.5m)"
           ],
-          "evidence": "R041 10/10; R043 6/10; R043-A 9.5/10; R056 7/10; R056-A 10/10; R058 7/10; R059 7.5/10 (6.5 independent). Recall 5/5 attempted, original average 75%, independent 73%, corrective 97.5%, all 81.43%. Next J012-B. Actual minutes unlogged.; J012-B independent refund report 16/20; approach/grain/aggregation correct, NULL handling incomplete. Next J012-C.; J012-C 10/10; J012 teaching complete.; J013-A 10/10; SELECT 1 recall 4/5 (reported attention slip); J013-B 5/10, NOT IN NULL trap corrective recall next.; J013-C 5/5; J013 teaching complete; next J014-A.",
+          "evidence": "R041 10/10; R043 6/10; R043-A 9.5/10; R056 7/10; R056-A 10/10; R058 7/10; R059 7.5/10 (6.5 independent). Recall 5/5 attempted, original average 75%, independent 73%, corrective 97.5%, all 81.43%. Next J012-B. Actual minutes unlogged.; J012-B independent refund report 16/20; approach/grain/aggregation correct, NULL handling incomplete. Next J012-C.; J012-C 10/10; J012 teaching complete.; J013-A 10/10; SELECT 1 recall 4/5 (reported attention slip); J013-B 5/10, NOT IN NULL trap corrective recall next.; J013-C 5/5; J013 teaching complete; next J014-A. J014-A 3/10; J014-B 6/10; paused J014-C. Remaining review carried forward.",
           "blocks": [
             {
               "label": "Active recall R041/R043/R056/R058/R059 (25m)",
@@ -75,7 +75,7 @@
           "subject": "Python",
           "minutes": 75,
           "task": "Baseline diagnostic (15m); Variables, types, dynamic typing, conversion (20m); Collections and control flow diagnostic/practice (20m); Independent coding (15m); Review and sync (5m)",
-          "status": "planned",
+          "status": "in_progress",
           "actualMinutes": null,
           "subtasks": [
             "Baseline diagnostic (15m)",
@@ -88,12 +88,12 @@
             {
               "label": "Baseline diagnostic (15m)",
               "minutes": 15,
-              "status": "planned"
+              "status": "complete"
             },
             {
               "label": "Variables, types, dynamic typing, conversion (20m)",
               "minutes": 20,
-              "status": "planned"
+              "status": "in_progress"
             },
             {
               "label": "Collections and control flow diagnostic/practice (20m)",
@@ -110,7 +110,8 @@
               "minutes": 5,
               "status": "planned"
             }
-          ]
+          ],
+          "evidence": "Baseline complete; tuple teaching 8/8, practical pending. C8 6/10 includes untaught append/loop prerequisites; append check 3/3. Restart from F01, no JS comparisons. Proposed curriculum V2, source outline mapped but fresh full-page audit pending."
         },
         {
           "subject": "Data Modelling / DBMS",
@@ -151,7 +152,8 @@
               "minutes": 5,
               "status": "planned"
             }
-          ]
+          ],
+          "evidence": "Not started at carry-forward snapshot. All original activities carried forward, subject to credit for later work today."
         }
       ],
       "recall": {
@@ -162,6 +164,69 @@
         "correctiveAverage": 97.5,
         "assessments": 7
       }
+    },
+    {
+      "date": "2026-12-07",
+      "day": 2,
+      "targets": [
+        {
+          "subject": "SQL",
+          "minutes": 255,
+          "task": "Carry forward J014-C and remaining JOIN practice (J015/J016), review and sync; Delayed recall R043/R056/R058/R059, NOT IN; continue foundation gaps after JOINs",
+          "status": "planned",
+          "actualMinutes": null,
+          "subtasks": [
+            "Carry forward J014-C and remaining JOIN practice (J015/J016), review and sync",
+            "Delayed recall R043/R056/R058/R059, NOT IN; continue foundation gaps after JOINs"
+          ],
+          "blocks": [
+            {
+              "label": "Carry forward J014-C and remaining JOIN practice (J015/J016), review and sync; Delayed recall R043/R056/R058/R059, NOT IN; continue foundation gaps after JOINs",
+              "minutes": 255,
+              "status": "planned"
+            }
+          ],
+          "evidence": "Carry-forward priority within regular allocation; no completion inferred."
+        },
+        {
+          "subject": "Python",
+          "minutes": 150,
+          "task": "Carry forward incomplete variables/types/conversion, control flow and collections blocks; independent coding and review; Restart F01 in prerequisite order; preserve prior tuple evidence; defer C9 until prerequisites; full PNP 80 pages and BossCoder 7 lectures/71 assignments mandatory",
+          "status": "planned",
+          "actualMinutes": null,
+          "subtasks": [
+            "Carry forward incomplete variables/types/conversion, control flow and collections blocks; independent coding and review",
+            "Restart F01 in prerequisite order; preserve prior tuple evidence; defer C9 until prerequisites; full PNP 80 pages and BossCoder 7 lectures/71 assignments mandatory"
+          ],
+          "blocks": [
+            {
+              "label": "Carry forward incomplete variables/types/conversion, control flow and collections blocks; independent coding and review; Restart F01 in prerequisite order; preserve prior tuple evidence; defer C9 until prerequisites; full PNP 80 pages and BossCoder 7 lectures/71 assignments mandatory",
+              "minutes": 150,
+              "status": "planned"
+            }
+          ],
+          "evidence": "Carry-forward priority within regular allocation; no completion inferred."
+        },
+        {
+          "subject": "Data Modelling / DBMS",
+          "minutes": 105,
+          "task": "Carry forward all five Dec 6 foundation blocks: DBMS/RDBMS, entities/attributes/relationships, keys/grain/cardinality, modelling challenge, review; Continue next foundation topics only after prerequisite completion",
+          "status": "planned",
+          "actualMinutes": null,
+          "subtasks": [
+            "Carry forward all five Dec 6 foundation blocks: DBMS/RDBMS, entities/attributes/relationships, keys/grain/cardinality, modelling challenge, review",
+            "Continue next foundation topics only after prerequisite completion"
+          ],
+          "blocks": [
+            {
+              "label": "Carry forward all five Dec 6 foundation blocks: DBMS/RDBMS, entities/attributes/relationships, keys/grain/cardinality, modelling challenge, review; Continue next foundation topics only after prerequisite completion",
+              "minutes": 105,
+              "status": "planned"
+            }
+          ],
+          "evidence": "Carry-forward priority within regular allocation; no completion inferred."
+        }
+      ]
     }
   ],
   "gaps": [
@@ -246,11 +311,77 @@
     [
       "J013-C",
       10
+    ],
+    [
+      "J014-A",
+      3
+    ],
+    [
+      "J014-B",
+      6
+    ],
+    [
+      "PY001-A",
+      8
+    ],
+    [
+      "PY001-B",
+      7
+    ],
+    [
+      "PY001-C",
+      9
+    ],
+    [
+      "PY002-A",
+      6
+    ],
+    [
+      "PY002-B",
+      8
+    ],
+    [
+      "PY002-C1",
+      6
+    ],
+    [
+      "PY002-C2",
+      9
+    ],
+    [
+      "PY002-C3",
+      7
+    ],
+    [
+      "PY002-C4",
+      10
+    ],
+    [
+      "PY002-C5",
+      10
+    ],
+    [
+      "PY002-C6",
+      9
+    ],
+    [
+      "PY002-C7",
+      10
+    ],
+    [
+      "PY002-C8",
+      6
+    ],
+    [
+      "Append prerequisite",
+      10
     ]
   ],
   "priorities": [
-    "J014-A — non-equi JOIN and range boundaries",
-    "R043/R056/R058/R059 and NOT IN — delayed review Dec 7",
-    "R041/R028 — delayed review Dec 9"
+    "J014-C — range JOIN corrective assessment",
+    "Python F01 — absolute zero; prerequisite-first, no JavaScript comparisons",
+    "Data Modelling / DBMS — foundation assessment",
+    "Delayed recall R043/R056/R058/R059 and NOT IN Dec 7",
+    "Delayed recall R041/R028 Dec 9"
   ]
 }
