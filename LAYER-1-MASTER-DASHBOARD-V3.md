@@ -1,0 +1,40 @@
+# Layer 1 Master Dashboard — V3.0
+Final approval: 2026-12-07. All seven phases (nine study blocks) approved. Employability first, not perfection. Target INR 20 LPA+ annual total compensation opportunities, not guaranteed offers or fixed salary. 600 gross hours, 100 six-hour equivalents, 6h Mon–Sat and 3h Sunday = 39h/week. Detailed provisional schedule Dec 7 2026–Mar 26 2027 inclusive (110 calendar days; partial transition days). Continuous-budget estimate about 108 days. Dates conditional on independent evidence, access and retention; no automatic mastery or offer.
+
+## Approved roadmap
+| Phase | Study block | Hours | Provisional start | Provisional end | Curriculum |
+|---|---|---:|---|---|---|
+|1A|SQL|72|2026-12-07|2026-12-19|[Approved record](https://github.com/MulikShrikantDattatray14/SQL-Mastery/blob/main/01-Curriculum/Layer-1-SQL-Employability-V3.md)|
+|1B|Python|72|2026-12-20|2027-01-01|[Approved record](https://github.com/MulikShrikantDattatray14/Python-Mastery/blob/main/01-Curriculum/Layer-1-Python-Employability-V3.md)|
+|1C|Data Modelling & DBMS|48|2027-01-02|2027-01-10|[Approved record](https://github.com/MulikShrikantDattatray14/Data-Modelling-Mastery/blob/main/01-Curriculum/Layer-1-Data-Modelling-DBMS-Employability-V3.md)|
+|2|DE Foundations|36|2027-01-11|2027-01-16|[Approved record](https://github.com/MulikShrikantDattatray14/data-engineering-journey/blob/main/curricula/Layer-1-Phase-2-DE-Foundations-V3.md)|
+|3|Big Data Engineering|90|2027-01-17|2027-02-02|[Approved record](https://github.com/MulikShrikantDattatray14/data-engineering-journey/blob/main/curricula/Layer-1-Phase-3-Big-Data-Engineering-V3.md)|
+|4|Cloud Data Engineering|60|2027-02-03|2027-02-13|[Approved record](https://github.com/MulikShrikantDattatray14/data-engineering-journey/blob/main/curricula/Layer-1-Phase-4-Cloud-Data-Engineering-V3.md)|
+|5|Production Data Engineering|72|2027-02-14|2027-02-26|[Approved record](https://github.com/MulikShrikantDattatray14/data-engineering-journey/blob/main/curricula/Layer-1-Phase-5-Production-Data-Engineering-V3.md)|
+|6|End-to-End Projects|90|2027-02-27|2027-03-15|[Approved record](https://github.com/MulikShrikantDattatray14/data-engineering-journey/blob/main/curricula/Layer-1-Phase-6-End-to-End-Projects-V3.md)|
+|7|Interview Mastery & Career Transition|60|2027-03-16|2027-03-26|[Approved record](https://github.com/MulikShrikantDattatray14/data-engineering-journey/blob/main/curricula/Layer-1-Phase-7-Interview-Mastery-Career-Transition-V3.md)|
+| Total | All seven phases | 600 | 2026-12-07 | 2027-03-26 | Approved |
+
+Technical phases 1–5: 450h; projects 90h; interviews 60h. Approval 100%, not learning completion. Existing V2 core curricula and original evidence retained. Active SQL Layer 1, then Python, then DM/DBMS, then phases 2–7, with spaced recall of previous subjects. No extra compulsory hours outside gross budget. Actual time unlogged unless reported. Progress from verified planned targets, not elapsed time. No new learning credit for planning.
+
+## Immediate checkpoint — Dec 7, SQL Layer 1 Day 1
+| Target | Minutes |
+|---|---:|
+| Delayed recall R043/R056/R058/R059/NOT IN |60|
+| J014-C fresh independent range JOIN assessment |30|
+| Boundary/overlap/unmatched/fan-out correction |60|
+| Multi-child JOIN and NULL-safe metrics |90|
+| Non-equi/temporal JOIN practice |60|
+| Timed mixed assessment and verification |30|
+| Review, revision queue, GitHub evidence |30|
+| Total |360|
+All planned in the existing daily record; no new completion inferred. One question at a time without hints. Historical JOIN teaching 13/16, not independent mastery. Python F01 and DM-F01 queued; old assessments preserved.
+
+## Portfolio and career gates
+Retail batch/cloud36h; NYC Taxi lakehouse30h; real-time ecommerce24h. Each proposed >=85/100, no critical correctness/security/reliability defects, reproducible tests and actual run evidence. At least two substantial verified projects for readiness; third remains planned. Prepare resume after first; selective applications when ready, targeted referrals by second. No fabricated work experience or performance.
+Technical fresh medium>=90%, selected hard>=80%, delayed recall including day7+, no unresolved critical gaps. Four formal mock rounds, cumulative >=85/100, independent project defense. Resume/LinkedIn/GitHub, truthful STAR stories, target role and compensation research. Weekly 20–30 tailored applications,5–10 referrals,5–10 recruiter outreach,2 mocks,1 review initially when applying; adaptive, not guaranteed. No application submissions authorized.
+
+## Governance
+[Canonical strategy](LAYERED-MASTERY-STRATEGY-V3.md). All original PNP/BossCoder concepts must be covered across layers; benchmarks, not primary teaching sources. Atomic source reconciliation, exact question mapping and comprehensive layer classification pending; do not claim zero omissions certified. Prior records and revisions remain intact. Teach new tools from absolute zero; Python without JavaScript comparisons. Actual environments/paid cloud access not yet verified; no spending or deployment authorized. Layer2 270–360h; Layer3 360–450h; Layer4 450–540+h provisional. Continue learning alongside applications or after job switch. No salary guarantee.
+
+[Central progress dashboard](MISSION-180-DASHBOARD.md) · [Machine-readable progress](dashboard/mission180.json)
