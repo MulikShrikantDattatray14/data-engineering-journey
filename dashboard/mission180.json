@@ -11,7 +11,7 @@
     {
       "name": "SQL",
       "repo": "SQL-Mastery",
-      "status": "JOIN teaching 11/16; recall 4/5; R058/R059 corrective assessment next"
+      "status": "JOIN teaching 11/16; recall 5/5 attempted; J012-B independent practical next"
     },
     {
       "name": "Python",
@@ -42,7 +42,7 @@
             "Begin semi/anti joins if ready (20m)",
             "Review and sync (7.5m)"
           ],
-          "evidence": "R041 10/10; R043 6/10; R043-A 9.5/10; R056 7/10; R056-A 10/10; R058 7/10. Recall 4/5; combined R058/R059 corrective challenge next. Actual minutes unlogged."
+          "evidence": "R041 10/10; R043 6/10; R043-A 9.5/10; R056 7/10; R056-A 10/10; R058 7/10; R059 7.5/10 (6.5 independent). Recall 5/5 attempted, original average 75%, independent 73%, corrective 97.5%, all 81.43%. Next J012-B. Actual minutes unlogged."
         },
         {
           "subject": "Python",
@@ -129,11 +129,15 @@
     [
       "R058",
       7
+    ],
+    [
+      "R059",
+      7.5
     ]
   ],
   "priorities": [
-    "R058/R059 — independent child matching and business grain, fresh corrective challenge",
-    "R043/R056/R058 — delayed review Dec 7",
+    "J012-B — independent order-level report",
+    "R043/R056/R058/R059 — delayed review Dec 7",
     "R041 — delayed recall Dec 9"
   ]
 }
