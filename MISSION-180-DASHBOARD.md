@@ -113,3 +113,7 @@ SQL 148 units/9 levels, Python 167/8, Data Modelling and DBMS 288/12; total 603/
 
 ## Data Modelling & DBMS Layer 1 approval — 2026-12-06
 [Approved Data Modelling Layer 1 plan](https://github.com/MulikShrikantDattatray14/Data-Modelling-Mastery/blob/main/01-Curriculum/Layer-1-Data-Modelling-DBMS-Employability-V3.md). 48 gross hours, provisional Jan 2–10 2027 conditional on Python exit. DM-F01 absolute zero. SQL/Python recall within budget. Phase 1 Layer 1 curricula all approved (192h total), not learning completion. SQL remains primary; Phase 2 proposal awaits approval. Prior evidence preserved; atomic source reconciliation pending. No new learning credit.
+
+
+## Phase 2 Layer 1 approval — 2026-12-06
+[Approved DE Foundations curriculum](curricula/Layer-1-Phase-2-DE-Foundations-V3.md). Seven modules, 36 gross hours, six small labs, provisional Jan 11–16 2027 conditional on Phase 1 readiness. Approved cumulative budget 228h/600h (38% of planned hours, not learning completion). SQL remains primary; Phase 3 awaiting approval. Historical learning preserved; no new learning credit; atomic source audits pending.
