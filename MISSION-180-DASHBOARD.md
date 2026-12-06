@@ -66,3 +66,6 @@ SQL active recall block completed (25 planned minutes credited); other original 
 
 ### J012-B independent refund report
 16/20; both child CTEs and joins correct; item defaults and net arithmetic require correction. SQLite 3.46.1 actually tested. Assessment block completed, mastery pending. JOIN teaching remains 11/16; next J012-C. Actual minutes unlogged. [SQL record](https://github.com/MulikShrikantDattatray14/SQL-Mastery/commit/fdc81a6f42d2cc615d9b2e4a3620cedb0225c15e).
+
+### J012-C checkpoint
+Independent 10/10; actual SQLite 3.46.1 confirms revenue 4000, direct join SUM 6000, SUM DISTINCT 3000, preaggregated join SUM 4000. JOIN teaching 12/16 (75%); next J013. Actual minutes unlogged. [SQL record](https://github.com/MulikShrikantDattatray14/SQL-Mastery/commit/6f830437ee52574fef3c9e36fcfd1e12d61f677c).
