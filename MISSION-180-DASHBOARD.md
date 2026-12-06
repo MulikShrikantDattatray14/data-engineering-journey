@@ -69,3 +69,6 @@ SQL active recall block completed (25 planned minutes credited); other original 
 
 ### J012-C checkpoint
 Independent 10/10; actual SQLite 3.46.1 confirms revenue 4000, direct join SUM 6000, SUM DISTINCT 3000, preaggregated join SUM 4000. JOIN teaching 12/16 (75%); next J013. Actual minutes unlogged. [SQL record](https://github.com/MulikShrikantDattatray14/SQL-Mastery/commit/6f830437ee52574fef3c9e36fcfd1e12d61f677c).
+
+### J013 checkpoint
+J013-A 10/10; SELECT 1 recall 4/5 (learner reports missed NOT); J013-B 5/10, logical credit for correlated NOT IN after alias correction. Actual SQLite 3.46.1 execution in J013-B confirms original NOT IN 0 rows, NOT EXISTS and both corrected queries 2 rows. SQL Server not tested. Next short corrective recall. JOIN teaching 12/16. Actual minutes unlogged. [SQL record](https://github.com/MulikShrikantDattatray14/SQL-Mastery/commit/96e49dadacf45809a5a573fd000535e4ea524c98).
