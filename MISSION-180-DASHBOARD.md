@@ -45,3 +45,6 @@ Update the dated targets, actual time, evidence, scores, revision results, next 
 
 ### Progressive index and time tracking
 After each substantive concept or assessment, update subject concept index, notes, practice and revision evidence, and central dashboard. Record actual focused minutes only from learner reports or explicit timing evidence; otherwise leave unlogged. Verify commits and readback. The daily audit is read-only; do not assume background sync. Targets are adaptive timeboxes, not guaranteed completions.
+
+## Day 1 live checkpoint — 2026-12-06
+SQL active recall 2/5: R041 10/10, R043 6/10; separate R043-A corrective attempt 9.5/10, conceptual 10/10. Actual SQLite 3.46.1 verification performed on R043-A turn (earlier runtime claims premature, now confirmed for R041/R043). Next R056; R043 delayed review Dec 7, R041 Dec 9. JOIN teaching remains 11/16. Actual minutes unlogged. [SQL evidence](https://github.com/MulikShrikantDattatray14/SQL-Mastery/commit/c38edb6c006267ad112072bf18e4ac7a61ad2d34).

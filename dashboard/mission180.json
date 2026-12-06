@@ -1,8 +1,8 @@
 {
-  "asOf": "2026-12-05",
+  "asOf": "2026-12-06",
   "start": "2026-12-06",
   "end": "2027-01-14",
-  "missionDay": 5,
+  "missionDay": 6,
   "revisionTracked": 59,
   "revisionIndexed": 20,
   "joinCompleted": 11,
@@ -11,7 +11,7 @@
     {
       "name": "SQL",
       "repo": "SQL-Mastery",
-      "status": "JOIN teaching 11/16; J012-B fresh independent implementation pending"
+      "status": "JOIN teaching 11/16; active recall 2/5; R043 immediate correction complete; next R056; J012-B pending"
     },
     {
       "name": "Python",
@@ -33,7 +33,7 @@
           "subject": "SQL",
           "minutes": 127.5,
           "task": "Active recall R041/R043/R056/R058/R059 (25m); Fresh J012-B independent practical assessment (45m); Duplicate diagnosis and DISTINCT traps (30m); Begin semi/anti joins if ready (20m); Review and sync (7.5m)",
-          "status": "planned",
+          "status": "in_progress",
           "actualMinutes": null,
           "subtasks": [
             "Active recall R041/R043/R056/R058/R059 (25m)",
@@ -41,7 +41,8 @@
             "Duplicate diagnosis and DISTINCT traps (30m)",
             "Begin semi/anti joins if ready (20m)",
             "Review and sync (7.5m)"
-          ]
+          ],
+          "evidence": "R041 10/10; R043 6/10; R043-A corrective 9.5/10 (conceptual 10/10). Next R056. Actual minutes unlogged."
         },
         {
           "subject": "Python",
@@ -104,12 +105,24 @@
     [
       "J012-A",
       7
+    ],
+    [
+      "R041",
+      10
+    ],
+    [
+      "R043",
+      6
+    ],
+    [
+      "R043-A",
+      9.5
     ]
   ],
   "priorities": [
-    "R041 — CTE grouping key projection",
-    "R043/R057 — missing aggregates and COALESCE",
-    "R056 — SUM vs arithmetic NULL",
-    "R058/R059 — combination grain and fan-out"
+    "R056 — SUM vs arithmetic NULL (next)",
+    "R058/R059 — combination grain and fan-out",
+    "R043 — delayed retest Dec 7",
+    "R041 — delayed recall Dec 9"
   ]
 }
