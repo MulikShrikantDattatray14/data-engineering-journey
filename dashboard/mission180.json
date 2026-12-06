@@ -5,13 +5,13 @@
   "missionDay": 6,
   "revisionTracked": 59,
   "revisionIndexed": 20,
-  "joinCompleted": 12,
+  "joinCompleted": 13,
   "joinTotal": 16,
   "subjects": [
     {
       "name": "SQL",
       "repo": "SQL-Mastery",
-      "status": "JOIN teaching 12/16; J013-B 5/10; short corrective recall next"
+      "status": "JOIN teaching 13/16; J014-A non-equi join next"
     },
     {
       "name": "Python",
@@ -42,7 +42,7 @@
             "Begin semi/anti joins if ready (20m)",
             "Review and sync (7.5m)"
           ],
-          "evidence": "R041 10/10; R043 6/10; R043-A 9.5/10; R056 7/10; R056-A 10/10; R058 7/10; R059 7.5/10 (6.5 independent). Recall 5/5 attempted, original average 75%, independent 73%, corrective 97.5%, all 81.43%. Next J012-B. Actual minutes unlogged.; J012-B independent refund report 16/20; approach/grain/aggregation correct, NULL handling incomplete. Next J012-C.; J012-C 10/10; J012 teaching complete.; J013-A 10/10; SELECT 1 recall 4/5 (reported attention slip); J013-B 5/10, NOT IN NULL trap corrective recall next.",
+          "evidence": "R041 10/10; R043 6/10; R043-A 9.5/10; R056 7/10; R056-A 10/10; R058 7/10; R059 7.5/10 (6.5 independent). Recall 5/5 attempted, original average 75%, independent 73%, corrective 97.5%, all 81.43%. Next J012-B. Actual minutes unlogged.; J012-B independent refund report 16/20; approach/grain/aggregation correct, NULL handling incomplete. Next J012-C.; J012-C 10/10; J012 teaching complete.; J013-A 10/10; SELECT 1 recall 4/5 (reported attention slip); J013-B 5/10, NOT IN NULL trap corrective recall next.; J013-C 5/5; J013 teaching complete; next J014-A.",
           "blocks": [
             {
               "label": "Active recall R041/R043/R056/R058/R059 (25m)",
@@ -62,7 +62,7 @@
             {
               "label": "Begin semi/anti joins if ready (20m)",
               "minutes": 20,
-              "status": "planned"
+              "status": "complete"
             },
             {
               "label": "Review and sync (7.5m)",
@@ -242,11 +242,15 @@
     [
       "J013-B",
       5
+    ],
+    [
+      "J013-C",
+      10
     ]
   ],
   "priorities": [
-    "J013-B corrective recall — NOT IN NULL trap",
-    "R043/R056/R058/R059 and SELECT 1/NOT IN — delayed review Dec 7",
-    "R041/R028 — delayed recall Dec 9"
+    "J014-A — non-equi JOIN and range boundaries",
+    "R043/R056/R058/R059 and NOT IN — delayed review Dec 7",
+    "R041/R028 — delayed review Dec 9"
   ]
 }

@@ -72,3 +72,6 @@ Independent 10/10; actual SQLite 3.46.1 confirms revenue 4000, direct join SUM 6
 
 ### J013 checkpoint
 J013-A 10/10; SELECT 1 recall 4/5 (learner reports missed NOT); J013-B 5/10, logical credit for correlated NOT IN after alias correction. Actual SQLite 3.46.1 execution in J013-B confirms original NOT IN 0 rows, NOT EXISTS and both corrected queries 2 rows. SQL Server not tested. Next short corrective recall. JOIN teaching 12/16. Actual minutes unlogged. [SQL record](https://github.com/MulikShrikantDattatray14/SQL-Mastery/commit/96e49dadacf45809a5a573fd000535e4ea524c98).
+
+### J013 completion — Day 1
+J013-C independent corrective 5/5; J013 teaching complete (13/16, 81.25%). Original SQL blocks completed 4/5, weighted 120/127.5 = 94.12%; overall 120/255 = 47.06%. 13 assessments attempted today, not all passed independently. Actual minutes unlogged. Next J014-A; schedule rebalance at 23:00 during active session. [SQL evidence](https://github.com/MulikShrikantDattatray14/SQL-Mastery/commit/4c55f5f2c47b3d98f6a89222b681e7dcbea3be99). Earlier runtime assertions require actual execution evidence; no new runtime test in this progress update.
