@@ -11,17 +11,17 @@
     {
       "name": "SQL",
       "repo": "SQL-Mastery",
-      "status": "JOIN teaching 13/16; J014-C next"
+      "status": "Layer 1 primary; J014-C next; atomic priority mapping pending"
     },
     {
       "name": "Python",
       "repo": "Python-Mastery",
-      "status": "Approved V2; F01 absolute zero next, source audit pending"
+      "status": "Layer 1 queued after SQL; F01 next; prior records preserved"
     },
     {
       "name": "Data Modelling / DBMS",
       "repo": "Data-Modelling-Mastery",
-      "status": "Approved V2; DM-F01 next, source audit pending"
+      "status": "Layer 1 queued after Python; DM-F01 next"
     }
   ],
   "days": [
@@ -407,5 +407,32 @@
         "levels": 12
       }
     ]
+  },
+  "strategy": {
+    "version": "3.0",
+    "approved": "2026-12-06",
+    "activeLayer": 1,
+    "primarySubject": "SQL",
+    "initialTargetLPA": 20,
+    "weeklyMinutes": 2340,
+    "regularDayMinutes": 360,
+    "sundayMinutes": 180,
+    "layer1Hours": [
+      540,
+      600
+    ],
+    "layer1EquivalentDays": [
+      90,
+      100
+    ],
+    "layer1EstimatedCalendarDays": [
+      97,
+      108
+    ],
+    "status": "Approved; atomic priority mapping pending",
+    "historicalPlan": "40-day parallel core plan superseded prospectively; prior daily records retained",
+    "nextCheckpoint": "J014-C; then priority-based SQL Layer 1 plan",
+    "sourceAudit": "Pending atomic reconciliation",
+    "canonicalPath": "LAYERED-MASTERY-STRATEGY-V3.md"
   }
 }
