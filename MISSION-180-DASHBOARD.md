@@ -121,3 +121,7 @@ SQL 148 units/9 levels, Python 167/8, Data Modelling and DBMS 288/12; total 603/
 
 ## Phase 3 Layer 1 approval — 2026-12-06
 [Approved Big Data curriculum](curricula/Layer-1-Phase-3-Big-Data-Engineering-V3.md). Six modules, 90 gross hours, eight labs, provisional Jan 17–Feb 2 conditional on Phase 2 readiness. Cumulative approved 318/600h (53% approval, not learning). SQL remains primary; Phase 4 awaiting approval. Existing learning preserved, source audits pending, no new learning credit.
+
+
+## Phase 4 Layer 1 approval — 2026-12-06
+[Approved Cloud Data Engineering curriculum](curricula/Layer-1-Phase-4-Cloud-Data-Engineering-V3.md). Five modules, 60 gross hours, eight labs, provisional Feb 3–13 conditional on Phase 3 readiness. Cumulative approved 378/600h (63% approval, not learning). SQL remains primary; Phase 5 awaiting approval. Existing learning preserved, source audits pending, no new learning credit. No cloud spending authorized.
