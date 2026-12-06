@@ -569,6 +569,28 @@
       "totalPhases": 5,
       "estimatedEnd": "2027-02-26",
       "status": "all technical curricula approved; learning in progress"
+    },
+    "phase6Layer1": {
+      "approved": "2026-12-06",
+      "plannedHours": 90,
+      "estimatedStart": "2027-02-27",
+      "estimatedEnd": "2027-03-15",
+      "status": "approved; queued after phase 5; dates conditional",
+      "path": "curricula/Layer-1-Phase-6-End-to-End-Projects-V3.md",
+      "projects": [
+        {
+          "name": "Retail Sales Analytics Platform",
+          "hours": 36
+        },
+        {
+          "name": "NYC Taxi Lakehouse Analytics Platform",
+          "hours": 30
+        },
+        {
+          "name": "Real-Time E-commerce Event Analytics",
+          "hours": 24
+        }
+      ]
     }
   }
 }
