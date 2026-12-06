@@ -21,7 +21,7 @@
     {
       "name": "Data Modelling / DBMS",
       "repo": "Data-Modelling-Mastery",
-      "status": "Layer 1 queued after Python; DM-F01 next"
+      "status": "Layer 1 approved; queued after Python; DM-F01; 48 gross hours; prior records preserved"
     }
   ],
   "days": [
@@ -511,6 +511,24 @@
       "next": "F01",
       "path": "01-Curriculum/Layer-1-Python-Employability-V3.md",
       "sourceReconciliation": "pending"
+    },
+    "dataModellingLayer1": {
+      "approved": "2026-12-06",
+      "plannedHours": 48,
+      "estimatedStart": "2027-01-02",
+      "estimatedEnd": "2027-01-10",
+      "status": "approved; queued after Python; dates conditional",
+      "next": "DM-F01",
+      "path": "01-Curriculum/Layer-1-Data-Modelling-DBMS-Employability-V3.md",
+      "sourceReconciliation": "pending"
+    },
+    "phase1Layer1": {
+      "approved": "2026-12-06",
+      "plannedHours": 192,
+      "approvedSubjects": 3,
+      "totalSubjects": 3,
+      "estimatedEnd": "2027-01-10",
+      "status": "all curricula approved; learning in progress; dates conditional"
     }
   }
 }
