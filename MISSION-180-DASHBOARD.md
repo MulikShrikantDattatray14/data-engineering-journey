@@ -63,3 +63,6 @@ Five original recalls: 75% average (73% independent credit); two corrective asse
 
 ### Day 1 weighted target completion / dashboard V2
 SQL active recall block completed (25 planned minutes credited); other original blocks pending. SQL block-count completion 1/5 = 20%; SQL weighted completion 25/127.5 = 19.6%; overall weighted completion 25/255 = 9.8%. Actual focused time unlogged. Python and modelling/DBMS not started. Minimal responsive website with system light/dark theme, section navigation, expandable evidence and automatic 30-second public raw GitHub JSON polling while visible, refresh on focus and manual refresh. This is near-real-time polling, not instantaneous push delivery; GitHub caching and Pages deployment may delay updates. Maintain dated blocks with minutes/status and update after each substantive learning milestone. No inferred actual time.
+
+### J012-B independent refund report
+16/20; both child CTEs and joins correct; item defaults and net arithmetic require correction. SQLite 3.46.1 actually tested. Assessment block completed, mastery pending. JOIN teaching remains 11/16; next J012-C. Actual minutes unlogged. [SQL record](https://github.com/MulikShrikantDattatray14/SQL-Mastery/commit/fdc81a6f42d2cc615d9b2e4a3620cedb0225c15e).

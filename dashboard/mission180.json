@@ -11,7 +11,7 @@
     {
       "name": "SQL",
       "repo": "SQL-Mastery",
-      "status": "JOIN teaching 11/16; recall 5/5 attempted; J012-B independent practical next"
+      "status": "JOIN teaching 11/16; J012-B assessed 16/20; next J012-C duplicate diagnosis"
     },
     {
       "name": "Python",
@@ -42,7 +42,7 @@
             "Begin semi/anti joins if ready (20m)",
             "Review and sync (7.5m)"
           ],
-          "evidence": "R041 10/10; R043 6/10; R043-A 9.5/10; R056 7/10; R056-A 10/10; R058 7/10; R059 7.5/10 (6.5 independent). Recall 5/5 attempted, original average 75%, independent 73%, corrective 97.5%, all 81.43%. Next J012-B. Actual minutes unlogged.",
+          "evidence": "R041 10/10; R043 6/10; R043-A 9.5/10; R056 7/10; R056-A 10/10; R058 7/10; R059 7.5/10 (6.5 independent). Recall 5/5 attempted, original average 75%, independent 73%, corrective 97.5%, all 81.43%. Next J012-B. Actual minutes unlogged.; J012-B independent refund report 16/20; approach/grain/aggregation correct, NULL handling incomplete. Next J012-C.",
           "blocks": [
             {
               "label": "Active recall R041/R043/R056/R058/R059 (25m)",
@@ -52,7 +52,7 @@
             {
               "label": "Fresh J012-B independent practical assessment (45m)",
               "minutes": 45,
-              "status": "planned"
+              "status": "complete"
             },
             {
               "label": "Duplicate diagnosis and DISTINCT traps (30m)",
@@ -222,10 +222,14 @@
     [
       "R059",
       7.5
+    ],
+    [
+      "J012-B refund report",
+      8
     ]
   ],
   "priorities": [
-    "J012-B — independent order-level report",
+    "J012-C — duplicate diagnosis and DISTINCT traps",
     "R043/R056/R058/R059 — delayed review Dec 7",
     "R041 — delayed recall Dec 9"
   ]
