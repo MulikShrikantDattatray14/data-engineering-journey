@@ -42,7 +42,34 @@
             "Begin semi/anti joins if ready (20m)",
             "Review and sync (7.5m)"
           ],
-          "evidence": "R041 10/10; R043 6/10; R043-A 9.5/10; R056 7/10; R056-A 10/10; R058 7/10; R059 7.5/10 (6.5 independent). Recall 5/5 attempted, original average 75%, independent 73%, corrective 97.5%, all 81.43%. Next J012-B. Actual minutes unlogged."
+          "evidence": "R041 10/10; R043 6/10; R043-A 9.5/10; R056 7/10; R056-A 10/10; R058 7/10; R059 7.5/10 (6.5 independent). Recall 5/5 attempted, original average 75%, independent 73%, corrective 97.5%, all 81.43%. Next J012-B. Actual minutes unlogged.",
+          "blocks": [
+            {
+              "label": "Active recall R041/R043/R056/R058/R059 (25m)",
+              "minutes": 25,
+              "status": "complete"
+            },
+            {
+              "label": "Fresh J012-B independent practical assessment (45m)",
+              "minutes": 45,
+              "status": "planned"
+            },
+            {
+              "label": "Duplicate diagnosis and DISTINCT traps (30m)",
+              "minutes": 30,
+              "status": "planned"
+            },
+            {
+              "label": "Begin semi/anti joins if ready (20m)",
+              "minutes": 20,
+              "status": "planned"
+            },
+            {
+              "label": "Review and sync (7.5m)",
+              "minutes": 7.5,
+              "status": "planned"
+            }
+          ]
         },
         {
           "subject": "Python",
@@ -56,6 +83,33 @@
             "Collections and control flow diagnostic/practice (20m)",
             "Independent coding (15m)",
             "Review and sync (5m)"
+          ],
+          "blocks": [
+            {
+              "label": "Baseline diagnostic (15m)",
+              "minutes": 15,
+              "status": "planned"
+            },
+            {
+              "label": "Variables, types, dynamic typing, conversion (20m)",
+              "minutes": 20,
+              "status": "planned"
+            },
+            {
+              "label": "Collections and control flow diagnostic/practice (20m)",
+              "minutes": 20,
+              "status": "planned"
+            },
+            {
+              "label": "Independent coding (15m)",
+              "minutes": 15,
+              "status": "planned"
+            },
+            {
+              "label": "Review and sync (5m)",
+              "minutes": 5,
+              "status": "planned"
+            }
           ]
         },
         {
@@ -70,9 +124,44 @@
             "Keys, grain and cardinality diagnostic (10m)",
             "Small modelling challenge (10m)",
             "Review and sync (5m)"
+          ],
+          "blocks": [
+            {
+              "label": "DBMS/RDBMS fundamentals (12.5m)",
+              "minutes": 12.5,
+              "status": "planned"
+            },
+            {
+              "label": "Entities, attributes and relationships (15m)",
+              "minutes": 15,
+              "status": "planned"
+            },
+            {
+              "label": "Keys, grain and cardinality diagnostic (10m)",
+              "minutes": 10,
+              "status": "planned"
+            },
+            {
+              "label": "Small modelling challenge (10m)",
+              "minutes": 10,
+              "status": "planned"
+            },
+            {
+              "label": "Review and sync (5m)",
+              "minutes": 5,
+              "status": "planned"
+            }
           ]
         }
-      ]
+      ],
+      "recall": {
+        "attempted": 5,
+        "total": 5,
+        "submissionAverage": 75,
+        "independentAverage": 73,
+        "correctiveAverage": 97.5,
+        "assessments": 7
+      }
     }
   ],
   "gaps": [
