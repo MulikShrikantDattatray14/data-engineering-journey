@@ -129,3 +129,7 @@ SQL 148 units/9 levels, Python 167/8, Data Modelling and DBMS 288/12; total 603/
 
 ## Phase 5 Layer 1 approval — 2026-12-06
 [Approved Production Data Engineering curriculum](curricula/Layer-1-Phase-5-Production-Data-Engineering-V3.md). Eleven modules, 72 gross hours, 11 integrated labs, provisional Feb14–26 conditional on Phase4 readiness. All five technical phases approved; cumulative450/600h (75% approval, not learning). SQL remains primary; Phase6 project proposal awaits approval. Prior evidence preserved; source audits pending; no new learning credit or cloud spending authorized.
+
+
+## Phase 6 Layer 1 approval — 2026-12-06
+[Approved portfolio curriculum](curricula/Layer-1-Phase-6-End-to-End-Projects-V3.md). Three projects, 90 gross hours (36 retail/30 taxi/24 streaming), provisional Feb27–Mar15 conditional on readiness. Cumulative approved 540/600h (90% approval, not learning). SQL remains primary; Phase7 awaiting approval. Prior records preserved; no project repositories created, no spending authorized, no new learning credit; atomic source audits pending.
