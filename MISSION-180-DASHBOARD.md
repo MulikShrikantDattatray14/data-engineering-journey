@@ -1,3 +1,21 @@
+# Active SQL Layer 1 — approved Dec 6, 2026
+
+[Approved SQL Layer 1 curriculum](https://github.com/MulikShrikantDattatray14/SQL-Mastery/blob/main/01-Curriculum/Layer-1-SQL-Employability-V3.md). 72h, Dec 7–19 provisional, 6h regular/3h Sunday. Day 1 Dec 7:
+
+| Target | Minutes |
+|---|---:|
+|Delayed independent recall R043/R056/R058/R059 and NOT IN NULL trap|60|
+|J014-C fresh range JOIN corrective assessment (no hints)|30|
+|Targeted correction: half-open boundaries, overlapping ranges, unmatched records and LEFT JOIN fan-out|60|
+|Independent multi-child JOIN and NULL-safe metric coding (fresh datasets)|90|
+|Independent advanced JOIN practice: non-equi and temporal matching, boundary cases|60|
+|Timed mixed JOIN assessment, verify outputs and diagnose errors|30|
+|Review, revision queue and GitHub evidence sync|30|
+
+Total 360 minutes, all planned. Python and DM targets queued; historical parallel targets below superseded, not deleted. No new learning credit. Source reconciliation pending.
+
+---
+
 # Active strategy — V3.0 (approved 2026-12-06)
 
 [Layered Mastery Strategy](LAYERED-MASTERY-STRATEGY-V3.md) governs future study. Initial target ₹20 LPA+ opportunities, not guaranteed offers. Layer 1: SQL → Python → DM/DBMS → phases 2–5 → projects → interviews/applications. 6h Mon–Sat, 3h Sunday; 540–600h estimated. Next SQL J014-C; atomic priority mapping pending. Python and DM pending learning transfers to respective subject queues. Historical parallel plan and all evidence below preserved, not current daily allocation. No new study credit.
