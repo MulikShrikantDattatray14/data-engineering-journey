@@ -1,3 +1,9 @@
+# Active Layer 1 master roadmap — final approval 2026-12-07
+
+[Complete Layer 1 Master Dashboard](LAYER-1-MASTER-DASHBOARD-V3.md). All seven phases approved (600h/600h, 100% curriculum approval, not learning). Technical450h, projects90h, interviews60h. Provisional Dec7 2026–Mar26 2027, 110 calendar days; conditional readiness. SQL primary, delayed recall then J014-C. Existing daily targets, original scores, revision queues and historical records preserved below. Atomic source reconciliation pending. No new study credit, project deployments, applications or spending authorized.
+
+---
+
 # Active SQL Layer 1 — approved Dec 6, 2026
 
 [Approved SQL Layer 1 curriculum](https://github.com/MulikShrikantDattatray14/SQL-Mastery/blob/main/01-Curriculum/Layer-1-SQL-Employability-V3.md). 72h, Dec 7–19 provisional, 6h regular/3h Sunday. Day 1 Dec 7:
