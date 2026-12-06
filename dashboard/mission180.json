@@ -16,7 +16,7 @@
     {
       "name": "Python",
       "repo": "Python-Mastery",
-      "status": "Layer 1 queued after SQL; F01 next; prior records preserved"
+      "status": "Layer 1 approved; queued after SQL; F01; 72 gross hours; prior learning preserved"
     },
     {
       "name": "Data Modelling / DBMS",
@@ -500,6 +500,16 @@
       "status": "approved",
       "next": "Delayed recall then J014-C",
       "path": "01-Curriculum/Layer-1-SQL-Employability-V3.md",
+      "sourceReconciliation": "pending"
+    },
+    "pythonLayer1": {
+      "approved": "2026-12-06",
+      "plannedHours": 72,
+      "estimatedStart": "2026-12-20",
+      "estimatedEnd": "2027-01-01",
+      "status": "approved; queued after SQL; dates conditional",
+      "next": "F01",
+      "path": "01-Curriculum/Layer-1-Python-Employability-V3.md",
       "sourceReconciliation": "pending"
     }
   }
