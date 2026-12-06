@@ -11,7 +11,7 @@
     {
       "name": "SQL",
       "repo": "SQL-Mastery",
-      "status": "JOIN teaching 11/16; active recall 2/5; R043 immediate correction complete; next R056; J012-B pending"
+      "status": "JOIN teaching 11/16; active recall 3/5; R056 corrective retest next; J012-B pending"
     },
     {
       "name": "Python",
@@ -42,7 +42,7 @@
             "Begin semi/anti joins if ready (20m)",
             "Review and sync (7.5m)"
           ],
-          "evidence": "R041 10/10; R043 6/10; R043-A corrective 9.5/10 (conceptual 10/10). Next R056. Actual minutes unlogged."
+          "evidence": "R041 10/10; R043 6/10; R043-A 9.5/10; R056 7/10. Active recall 3/5; R056 corrective retest next. Actual minutes unlogged."
         },
         {
           "subject": "Python",
@@ -117,12 +117,16 @@
     [
       "R043-A",
       9.5
+    ],
+    [
+      "R056",
+      7
     ]
   ],
   "priorities": [
-    "R056 — SUM vs arithmetic NULL (next)",
-    "R058/R059 — combination grain and fan-out",
-    "R043 — delayed retest Dec 7",
+    "R056 — corrective recall: AVG denominator, all-NULL aggregates, count zero",
+    "R058/R059 — grain and fan-out",
+    "R043/R056 — delayed review Dec 7",
     "R041 — delayed recall Dec 9"
   ]
 }

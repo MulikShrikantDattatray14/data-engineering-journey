@@ -48,3 +48,6 @@ After each substantive concept or assessment, update subject concept index, note
 
 ## Day 1 live checkpoint — 2026-12-06
 SQL active recall 2/5: R041 10/10, R043 6/10; separate R043-A corrective attempt 9.5/10, conceptual 10/10. Actual SQLite 3.46.1 verification performed on R043-A turn (earlier runtime claims premature, now confirmed for R041/R043). Next R056; R043 delayed review Dec 7, R041 Dec 9. JOIN teaching remains 11/16. Actual minutes unlogged. [SQL evidence](https://github.com/MulikShrikantDattatray14/SQL-Mastery/commit/c38edb6c006267ad112072bf18e4ac7a61ad2d34).
+
+### R056 assessment update
+Independent recall 7/10 (output 4/6, reasoning 2/2, business 1/2). Active recall 3/5 attempted; corrective practice pending. Gaps: AVG denominator, all-NULL SUM/AVG, COUNT includes zero. SQLite 3.46.1 executed on this turn; earlier R041/R043/R043-A runtime claims now verified by actual rerun, not backdated. [SQL evidence](https://github.com/MulikShrikantDattatray14/SQL-Mastery/commit/c6297693fad543e277e66caf4f436f071e85dfee). Actual minutes unlogged; JOIN teaching 11/16 unchanged.
