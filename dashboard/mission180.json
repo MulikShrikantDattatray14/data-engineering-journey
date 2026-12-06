@@ -487,7 +487,7 @@
       97,
       108
     ],
-    "status": "Approved; atomic priority mapping pending",
+    "status": "All seven Layer 1 phases approved; atomic priority/source reconciliation pending",
     "historicalPlan": "40-day parallel core plan superseded prospectively; prior daily records retained",
     "nextCheckpoint": "Delayed recall R043/R056/R058/R059/NOT IN, then J014-C",
     "sourceAudit": "Pending atomic reconciliation",
@@ -591,6 +591,124 @@
           "hours": 24
         }
       ]
+    },
+    "phase7Layer1": {
+      "approved": "2026-12-07",
+      "plannedHours": 60,
+      "estimatedStart": "2027-03-16",
+      "estimatedEnd": "2027-03-26",
+      "status": "approved; queued after phase 6; dates conditional",
+      "path": "curricula/Layer-1-Phase-7-Interview-Mastery-Career-Transition-V3.md"
+    },
+    "layer1Master": {
+      "version": "3.0",
+      "approved": "2026-12-07",
+      "approvedPhases": 7,
+      "totalPhases": 7,
+      "approvedHours": 600,
+      "totalHours": 600,
+      "technicalHours": 450,
+      "projectHours": 90,
+      "interviewHours": 60,
+      "equivalentDays": 100,
+      "calendarDays": 110,
+      "start": "2026-12-07",
+      "estimatedEnd": "2027-03-26",
+      "status": "all curricula locked; learning in progress; no new learning credit",
+      "path": "LAYER-1-MASTER-DASHBOARD-V3.md",
+      "phases": [
+        {
+          "phase": "1A",
+          "name": "SQL",
+          "hours": 72,
+          "start": "2026-12-07",
+          "end": "2026-12-19",
+          "repository": "MulikShrikantDattatray14/SQL-Mastery",
+          "path": "01-Curriculum/Layer-1-SQL-Employability-V3.md",
+          "approval": "locked"
+        },
+        {
+          "phase": "1B",
+          "name": "Python",
+          "hours": 72,
+          "start": "2026-12-20",
+          "end": "2027-01-01",
+          "repository": "MulikShrikantDattatray14/Python-Mastery",
+          "path": "01-Curriculum/Layer-1-Python-Employability-V3.md",
+          "approval": "locked"
+        },
+        {
+          "phase": "1C",
+          "name": "Data Modelling & DBMS",
+          "hours": 48,
+          "start": "2027-01-02",
+          "end": "2027-01-10",
+          "repository": "MulikShrikantDattatray14/Data-Modelling-Mastery",
+          "path": "01-Curriculum/Layer-1-Data-Modelling-DBMS-Employability-V3.md",
+          "approval": "locked"
+        },
+        {
+          "phase": "2",
+          "name": "DE Foundations",
+          "hours": 36,
+          "start": "2027-01-11",
+          "end": "2027-01-16",
+          "repository": "MulikShrikantDattatray14/data-engineering-journey",
+          "path": "curricula/Layer-1-Phase-2-DE-Foundations-V3.md",
+          "approval": "locked"
+        },
+        {
+          "phase": "3",
+          "name": "Big Data Engineering",
+          "hours": 90,
+          "start": "2027-01-17",
+          "end": "2027-02-02",
+          "repository": "MulikShrikantDattatray14/data-engineering-journey",
+          "path": "curricula/Layer-1-Phase-3-Big-Data-Engineering-V3.md",
+          "approval": "locked"
+        },
+        {
+          "phase": "4",
+          "name": "Cloud Data Engineering",
+          "hours": 60,
+          "start": "2027-02-03",
+          "end": "2027-02-13",
+          "repository": "MulikShrikantDattatray14/data-engineering-journey",
+          "path": "curricula/Layer-1-Phase-4-Cloud-Data-Engineering-V3.md",
+          "approval": "locked"
+        },
+        {
+          "phase": "5",
+          "name": "Production Data Engineering",
+          "hours": 72,
+          "start": "2027-02-14",
+          "end": "2027-02-26",
+          "repository": "MulikShrikantDattatray14/data-engineering-journey",
+          "path": "curricula/Layer-1-Phase-5-Production-Data-Engineering-V3.md",
+          "approval": "locked"
+        },
+        {
+          "phase": "6",
+          "name": "End-to-End Projects",
+          "hours": 90,
+          "start": "2027-02-27",
+          "end": "2027-03-15",
+          "repository": "MulikShrikantDattatray14/data-engineering-journey",
+          "path": "curricula/Layer-1-Phase-6-End-to-End-Projects-V3.md",
+          "approval": "locked"
+        },
+        {
+          "phase": "7",
+          "name": "Interview Mastery & Career Transition",
+          "hours": 60,
+          "start": "2027-03-16",
+          "end": "2027-03-26",
+          "repository": "MulikShrikantDattatray14/data-engineering-journey",
+          "path": "curricula/Layer-1-Phase-7-Interview-Mastery-Career-Transition-V3.md",
+          "approval": "locked"
+        }
+      ],
+      "sourceReconciliation": "pending"
     }
   }
 }
