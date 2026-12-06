@@ -529,6 +529,14 @@
       "totalSubjects": 3,
       "estimatedEnd": "2027-01-10",
       "status": "all curricula approved; learning in progress; dates conditional"
+    },
+    "phase2Layer1": {
+      "approved": "2026-12-06",
+      "plannedHours": 36,
+      "estimatedStart": "2027-01-11",
+      "estimatedEnd": "2027-01-16",
+      "status": "approved; queued after phase 1; dates conditional",
+      "path": "curricula/Layer-1-Phase-2-DE-Foundations-V3.md"
     }
   }
 }
