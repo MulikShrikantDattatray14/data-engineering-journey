@@ -553,6 +553,22 @@
       "estimatedEnd": "2027-02-13",
       "status": "approved; queued after phase 3; dates conditional",
       "path": "curricula/Layer-1-Phase-4-Cloud-Data-Engineering-V3.md"
+    },
+    "phase5Layer1": {
+      "approved": "2026-12-06",
+      "plannedHours": 72,
+      "estimatedStart": "2027-02-14",
+      "estimatedEnd": "2027-02-26",
+      "status": "approved; queued after phase 4; dates conditional",
+      "path": "curricula/Layer-1-Phase-5-Production-Data-Engineering-V3.md"
+    },
+    "technicalLayer1": {
+      "approved": "2026-12-06",
+      "plannedHours": 450,
+      "approvedPhases": 5,
+      "totalPhases": 5,
+      "estimatedEnd": "2027-02-26",
+      "status": "all technical curricula approved; learning in progress"
     }
   }
 }
