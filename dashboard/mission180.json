@@ -16,12 +16,12 @@
     {
       "name": "Python",
       "repo": "Python-Mastery",
-      "status": "Restart F01 absolute zero; curriculum V2 source audit pending"
+      "status": "Approved V2; F01 absolute zero next, source audit pending"
     },
     {
       "name": "Data Modelling / DBMS",
       "repo": "Data-Modelling-Mastery",
-      "status": "Foundation assessment next"
+      "status": "Approved V2; DM-F01 next, source audit pending"
     }
   ],
   "days": [
@@ -383,5 +383,29 @@
     "Data Modelling / DBMS — foundation assessment",
     "Delayed recall R043/R056/R058/R059 and NOT IN Dec 7",
     "Delayed recall R041/R028 Dec 9"
-  ]
+  ],
+  "curriculum": {
+    "version": "2.0",
+    "approved": "2026-12-06",
+    "units": 603,
+    "levels": 29,
+    "sourceAudit": "Atomic reconciliation pending",
+    "subjects": [
+      {
+        "name": "SQL",
+        "units": 148,
+        "levels": 9
+      },
+      {
+        "name": "Python",
+        "units": 167,
+        "levels": 8
+      },
+      {
+        "name": "Data Modelling / DBMS",
+        "units": 288,
+        "levels": 12
+      }
+    ]
+  }
 }
