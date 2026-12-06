@@ -284,7 +284,106 @@
         }
       ],
       "layer": 1,
-      "layerSubjectDay": 1
+      "layerSubjectDay": 1,
+      "sessionStart": "2026-12-07T09:00:00+05:30",
+      "fourBlockView": [
+        {
+          "name": "Active recall and retention",
+          "minutes": 90,
+          "tasks": [
+            [
+              "R043",
+              15
+            ],
+            [
+              "R056",
+              10
+            ],
+            [
+              "R058",
+              10
+            ],
+            [
+              "R059",
+              15
+            ],
+            [
+              "NOT IN vs NOT EXISTS NULL trap",
+              10
+            ],
+            [
+              "J014-C independent assessment",
+              30
+            ]
+          ],
+          "status": "planned"
+        },
+        {
+          "name": "Advanced JOINs and weakness correction",
+          "minutes": 90,
+          "tasks": [
+            [
+              "Overlapping ranges and boundaries",
+              20
+            ],
+            [
+              "Unmatched records and LEFT JOIN",
+              20
+            ],
+            [
+              "Fan-out and cardinality correction",
+              20
+            ],
+            [
+              "Multi-table JOIN practical",
+              30
+            ]
+          ],
+          "status": "planned"
+        },
+        {
+          "name": "Independent SQL problem solving",
+          "minutes": 90,
+          "tasks": [
+            [
+              "Multi-child JOIN and preaggregation",
+              30
+            ],
+            [
+              "NULL-safe business metrics",
+              30
+            ],
+            [
+              "Non-equi and temporal matching",
+              30
+            ]
+          ],
+          "status": "planned"
+        },
+        {
+          "name": "Assessment, revision and verification",
+          "minutes": 90,
+          "tasks": [
+            [
+              "Advanced boundary cases",
+              30
+            ],
+            [
+              "Timed mixed assessment",
+              30
+            ],
+            [
+              "Important learnings and weakness analysis",
+              15
+            ],
+            [
+              "GitHub sync and revision queue",
+              15
+            ]
+          ],
+          "status": "planned"
+        }
+      ]
     }
   ],
   "gaps": [
@@ -489,7 +588,7 @@
     ],
     "status": "All seven Layer 1 phases approved; atomic priority/source reconciliation pending",
     "historicalPlan": "40-day parallel core plan superseded prospectively; prior daily records retained",
-    "nextCheckpoint": "Delayed recall R043/R056/R058/R059/NOT IN, then J014-C",
+    "nextCheckpoint": "Dec 7 09:00 IST Block 1: delayed recall R043/R056/R058/R059/NOT IN then J014-C",
     "sourceAudit": "Pending atomic reconciliation",
     "canonicalPath": "LAYERED-MASTERY-STRATEGY-V3.md",
     "sqlLayer1": {
@@ -500,7 +599,8 @@
       "status": "approved",
       "next": "Delayed recall then J014-C",
       "path": "01-Curriculum/Layer-1-SQL-Employability-V3.md",
-      "sourceReconciliation": "pending"
+      "sourceReconciliation": "pending",
+      "afterJoins": "Restart SQL-F01 Database introduction, then follow approved curriculum sequentially; preserve previous evidence and verify retention."
     },
     "pythonLayer1": {
       "approved": "2026-12-06",
@@ -772,6 +872,7 @@
       "path": "MASTERY-GATES-AND-FUTURE-LAYERS-V3.md",
       "sourceAudit": "pending atomic reconciliation",
       "dates": "provisional, extend until mastery"
-    }
+    },
+    "careerSupport": "After readiness, find verified openings, screen eligibility, tailor resumes, referrals and applications; submit only with user authorization and supported tools; no fabricated qualifications or guaranteed offers."
   }
 }
