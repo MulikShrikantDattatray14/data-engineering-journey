@@ -54,3 +54,6 @@ Independent recall 7/10 (output 4/6, reasoning 2/2, business 1/2). Active recall
 
 ### R056-A corrective assessment
 Independent 10/10, 21/21 cells correct; actual SQLite 3.46.1 execution confirmed this assessment. Original R056 7/10 preserved; learner-reported slips, provisional conceptual 8/10. Next R058, delayed review Dec 7. Prior runtime assertions for R041/R043/R043-A/R056 lacked tool evidence; require actual reruns. [SQL record](https://github.com/MulikShrikantDattatray14/SQL-Mastery/commit/230c5f17817f26a1504bcac8566854b4eb74f50d).
+
+### R058 independent recall
+7/10; native grain and first join correct; final join 3 predicted vs 5 actual, identifiable grain wrongly equated with revenue suitability. SQLite 3.46.1 actually executed via container: five rows, sums 6000/4000/4000. Next combined R058/R059 challenge. JOIN coverage 11/16, actual minutes unlogged. [Evidence](https://github.com/MulikShrikantDattatray14/SQL-Mastery/commit/f8c47fd229e0e953bb7073aa1a09879ab9305357).
