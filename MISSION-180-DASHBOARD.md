@@ -1,3 +1,9 @@
+# Active strategy — V3.0 (approved 2026-12-06)
+
+[Layered Mastery Strategy](LAYERED-MASTERY-STRATEGY-V3.md) governs future study. Initial target ₹20 LPA+ opportunities, not guaranteed offers. Layer 1: SQL → Python → DM/DBMS → phases 2–5 → projects → interviews/applications. 6h Mon–Sat, 3h Sunday; 540–600h estimated. Next SQL J014-C; atomic priority mapping pending. Python and DM pending learning transfers to respective subject queues. Historical parallel plan and all evidence below preserved, not current daily allocation. No new study credit.
+
+---
+
 # Mission 180 · Data Engineering Command Center
 
 > Active dashboard for the career transition. Baseline 2026-12-05. Previous dashboards are historical, not the current plan.
