@@ -709,6 +709,69 @@
         }
       ],
       "sourceReconciliation": "pending"
+    },
+    "masteryGovernance": {
+      "approved": "2026-12-07",
+      "primaryGoal": "Complete and independently master all Layer 1 subjects, modules, projects and interview preparation before advancing",
+      "advanceOnlyAfterCoachEvidenceApproval": true,
+      "regularDayMinimumMinutes": 360,
+      "sundayMinutes": 180,
+      "extraHours": "Voluntary and sustainable",
+      "laterLayerDailyMinutes": [
+        120,
+        180
+      ],
+      "laterLayerRule": "Only next unlocked layer, while prioritizing Layer 1 retention, practice and interviews",
+      "layer1Gate": {
+        "allSevenPhases": true,
+        "allApprovedModules": true,
+        "allThreeProjects": true,
+        "allFourMocks": true,
+        "mediumMinimumPercent": 90,
+        "hardMinimumPercent": 80,
+        "projectMinimumScore": 85,
+        "mockMinimumScore": 85,
+        "delayedRecall": "Two sessions including day 7+",
+        "criticalGapsAllowed": false,
+        "coachApprovalRequired": true,
+        "jobOfferRequired": false
+      },
+      "futureLayers": [
+        {
+          "layer": 2,
+          "status": "locked pending Layer 1 mastery",
+          "hours": [
+            270,
+            360
+          ],
+          "targetLPA": "25–30+",
+          "focus": "Advanced SQL, Python, modelling, Spark, cloud, orchestration, streaming, projects and interviews"
+        },
+        {
+          "layer": 3,
+          "status": "locked pending Layer 2 mastery",
+          "hours": [
+            360,
+            450
+          ],
+          "targetLPA": "30–40+",
+          "focus": "Production reliability, scale, optimization, governance, infrastructure, projects and interviews"
+        },
+        {
+          "layer": 4,
+          "status": "locked pending Layer 3 mastery",
+          "hours": [
+            450,
+            540
+          ],
+          "upperOpen": true,
+          "targetLPA": "40+",
+          "focus": "Advanced internals, architecture, specialization, remaining source coverage, projects and interviews"
+        }
+      ],
+      "path": "MASTERY-GATES-AND-FUTURE-LAYERS-V3.md",
+      "sourceAudit": "pending atomic reconciliation",
+      "dates": "provisional, extend until mastery"
     }
   }
 }
