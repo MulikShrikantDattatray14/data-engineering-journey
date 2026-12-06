@@ -11,7 +11,7 @@
     {
       "name": "SQL",
       "repo": "SQL-Mastery",
-      "status": "Layer 1 primary; J014-C next; atomic priority mapping pending"
+      "status": "SQL Layer 1 approved; Dec 7 Day 1 planned 360m; recall then J014-C"
     },
     {
       "name": "Python",
@@ -171,6 +171,62 @@
       "targets": [
         {
           "subject": "SQL",
+          "minutes": 360,
+          "task": "Delayed independent recall R043/R056/R058/R059 and NOT IN NULL trap; J014-C fresh range JOIN corrective assessment (no hints); Targeted correction: half-open boundaries, overlapping ranges, unmatched records and LEFT JOIN fan-out; Independent multi-child JOIN and NULL-safe metric coding (fresh datasets); Independent advanced JOIN practice: non-equi and temporal matching, boundary cases; Timed mixed JOIN assessment, verify outputs and diagnose errors; Review, revision queue and GitHub evidence sync",
+          "status": "planned",
+          "actualMinutes": null,
+          "subtasks": [
+            "Delayed independent recall R043/R056/R058/R059 and NOT IN NULL trap",
+            "J014-C fresh range JOIN corrective assessment (no hints)",
+            "Targeted correction: half-open boundaries, overlapping ranges, unmatched records and LEFT JOIN fan-out",
+            "Independent multi-child JOIN and NULL-safe metric coding (fresh datasets)",
+            "Independent advanced JOIN practice: non-equi and temporal matching, boundary cases",
+            "Timed mixed JOIN assessment, verify outputs and diagnose errors",
+            "Review, revision queue and GitHub evidence sync"
+          ],
+          "blocks": [
+            {
+              "label": "Delayed independent recall R043/R056/R058/R059 and NOT IN NULL trap",
+              "minutes": 60,
+              "status": "planned"
+            },
+            {
+              "label": "J014-C fresh range JOIN corrective assessment (no hints)",
+              "minutes": 30,
+              "status": "planned"
+            },
+            {
+              "label": "Targeted correction: half-open boundaries, overlapping ranges, unmatched records and LEFT JOIN fan-out",
+              "minutes": 60,
+              "status": "planned"
+            },
+            {
+              "label": "Independent multi-child JOIN and NULL-safe metric coding (fresh datasets)",
+              "minutes": 90,
+              "status": "planned"
+            },
+            {
+              "label": "Independent advanced JOIN practice: non-equi and temporal matching, boundary cases",
+              "minutes": 60,
+              "status": "planned"
+            },
+            {
+              "label": "Timed mixed JOIN assessment, verify outputs and diagnose errors",
+              "minutes": 30,
+              "status": "planned"
+            },
+            {
+              "label": "Review, revision queue and GitHub evidence sync",
+              "minutes": 30,
+              "status": "planned"
+            }
+          ],
+          "evidence": "Approved SQL Layer 1 Day 1 plan; no completion inferred."
+        }
+      ],
+      "supersededTargets": [
+        {
+          "subject": "SQL",
           "minutes": 255,
           "task": "Carry forward J014-C and remaining JOIN practice (J015/J016), review and sync; Delayed recall R043/R056/R058/R059, NOT IN; continue foundation gaps after JOINs",
           "status": "planned",
@@ -226,7 +282,9 @@
           ],
           "evidence": "Carry-forward priority within regular allocation; no completion inferred."
         }
-      ]
+      ],
+      "layer": 1,
+      "layerSubjectDay": 1
     }
   ],
   "gaps": [
@@ -431,8 +489,18 @@
     ],
     "status": "Approved; atomic priority mapping pending",
     "historicalPlan": "40-day parallel core plan superseded prospectively; prior daily records retained",
-    "nextCheckpoint": "J014-C; then priority-based SQL Layer 1 plan",
+    "nextCheckpoint": "Delayed recall R043/R056/R058/R059/NOT IN, then J014-C",
     "sourceAudit": "Pending atomic reconciliation",
-    "canonicalPath": "LAYERED-MASTERY-STRATEGY-V3.md"
+    "canonicalPath": "LAYERED-MASTERY-STRATEGY-V3.md",
+    "sqlLayer1": {
+      "approved": "2026-12-06",
+      "start": "2026-12-07",
+      "estimatedEnd": "2026-12-19",
+      "plannedHours": 72,
+      "status": "approved",
+      "next": "Delayed recall then J014-C",
+      "path": "01-Curriculum/Layer-1-SQL-Employability-V3.md",
+      "sourceReconciliation": "pending"
+    }
   }
 }
