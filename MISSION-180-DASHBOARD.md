@@ -105,3 +105,7 @@ Original planned-block completion: SQL 120/127.5 = 94.12%; Python 15/75 = 20%; D
 
 ## Approved integrated curriculum V2.0 — 2026-12-06
 SQL 148 units/9 levels, Python 167/8, Data Modelling and DBMS 288/12; total 603/29. All three approved by learner. Canonical unit indexes, coaching frameworks, Skills.md and source-audit baselines synchronized in subject repositories. Source audit is pending at atomic level, not certified complete. Previous learning and scores preserved. SQL J014-C, Python F01 (no JS comparisons, C9 deferred), DM-F01. Regular 510m, Sunday 255m optional cap 300m. No new study credit or runtime verification. [Coaching agreement](COACHING-AGREEMENT-V2.md).
+
+
+## Python Layer 1 approval — 2026-12-06
+[Approved Python Layer 1 plan](https://github.com/MulikShrikantDattatray14/Python-Mastery/blob/main/01-Curriculum/Layer-1-Python-Employability-V3.md). 72 gross hours, provisional Dec 20–Jan 1 conditional on SQL exit. F01 absolute zero, previous scores preserved, C9 deferred until prerequisites. SQL revision within budget. No new learning credit. SQL remains primary; DM Layer 1 not yet approved. Atomic source reconciliation pending.
