@@ -1,3 +1,9 @@
+# Day 1 live checkpoint — R056-B completed, 2026-12-10
+
+R056-B corrective numerical recall 5/5, subsequent teach-back correct after prior teaching. Original R056 provisional 9/10 retained; very high priority, next review Dec11 proposed. Actual container SQLite 3.46.1 executed R056-B, reconstructed R056 and R043 original/corrected fixtures this turn and confirmed outputs; earlier Dec10 execution assertions lacked tool evidence when made, now verified without backdating. SQL Server untested. [Subject evidence](https://github.com/MulikShrikantDattatray14/SQL-Mastery/commit/de60fa3dff0e52d544316b51d556b39ab6ef532d). Block1 25/120 (20.83%); blocks2–5 0%; daily mandatory 25/360 (6.94%), stretch equivalent 25/600 (4.17%); actual focused minutes unlogged. Original assessment average 92.5%, corrective score tracked separately. JOIN teaching 13/16 unchanged. Long-term retention pending. Next R058 delayed independent recall.
+
+---
+
 # Day 1 live checkpoint — R056 delayed recall, 2026-12-10
 
 R056 provisional 9/10 (6/6 output, 1/2 explanation, 2/2 business); all 21 cells match actual SQLite 3.46.1 execution on reconstructed fixture, original question not visible, SQL Server untested. COUNT(amount) explanation contradicts correct zero output; SUM scalar-addition and AVG denominator reasoning require correction. Business interpretation good. [SQL evidence](https://github.com/MulikShrikantDattatray14/SQL-Mastery/commit/a7a0c188392f39912b3327471cdcec58df1abf7e). Short independent corrective recall pending before R058. Block1 15/120 completed (12.5%), 25/120 attempted (20.83%); day 15/360 completed (4.17%), 25/360 attempted (6.94%). Actual focused minutes unlogged. Assessment average 9.25/10 across R043 and R056; JOIN teaching 13/16 unchanged. No new teaching credit. R043 Dec10 execution assertion from prior session not independently verified by this run; requires actual rerun before relying on runtime evidence.
