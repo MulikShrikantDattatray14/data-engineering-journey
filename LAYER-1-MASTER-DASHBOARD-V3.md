@@ -1,3 +1,9 @@
+# Day 1 live checkpoint — R043 delayed recall, 2026-12-10
+
+R043 fresh equivalent delayed independent recall completed: 9.5/10 submission, 10/10 conceptual; Q1 4/4, Q2 2/2, Q3 3.5/4 (minor handwritten identifier/comma issues). Actual SQLite 3.46.1 execution of original and normalized corrected query verified; SQL Server untested. [Subject evidence](https://github.com/MulikShrikantDattatray14/SQL-Mastery/commit/f8994cd875131f448928c240ad9d03fc8c2e4c0d). Day-7+ retention pending; proposed next review Dec 17. Block 1 weighted objectives 15/120 (12.5%); blocks 2–5 zero new objectives completed, optional blocks not planned today. Daily mandatory 15/360 (4.17%), stretch equivalent 15/600 (2.5%); actual focused minutes unlogged. JOIN teaching 13/16 (81.25%), overall subject mastery and cumulative actual Layer 1 hours not established. Next R056 delayed independent recall. No new teaching credit. Preserve previous scores and pending revisions.
+
+---
+
 # Day 1 execution plan — 2026-12-10, 12:00 IST
 
 Learner has nine hours until 21:00; target three mandatory blocks of 120 focused minutes each; optional blocks not planned today. Proposed timetable: preparation 12:00–12:30, lunch 12:30–13:00, block1 13:00–15:24, break until 15:40, block2 15:40–18:04, meal/recovery until 18:25, block3 18:25–20:49, wrap-up until 21:00. Adapt to actual progress and breaks.
