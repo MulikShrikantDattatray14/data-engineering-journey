@@ -1,3 +1,9 @@
+# Day 1 live checkpoint — R058 delayed recall, 2026-12-10
+
+R058 independent 8/10; native grains, row counts 5/9 and revenue totals 6500/19500 correct; parent IDs and payment combinations require correction. Actual container SQLite 3.46.1 verified both joins and sums, SQL Server untested. [SQL evidence](https://github.com/MulikShrikantDattatray14/SQL-Mastery/commit/707e794dc804e30fa338b755f4244f88411875a2). Corrective check pending before R059. Block1 25/120 complete (20.83%),35/120 attempted (29.17%); daily 25/360 complete (6.94%),35/360 attempted (9.72%); stretch completed 25/600 (4.17%). Actual focused minutes unlogged. Original assessment average (9.5+9+8)/30=88.33%; JOIN teaching 13/16 unchanged. No new teaching credit. Next short corrective recall.
+
+---
+
 # Day 1 live checkpoint — R056-B completed, 2026-12-10
 
 R056-B corrective numerical recall 5/5, subsequent teach-back correct after prior teaching. Original R056 provisional 9/10 retained; very high priority, next review Dec11 proposed. Actual container SQLite 3.46.1 executed R056-B, reconstructed R056 and R043 original/corrected fixtures this turn and confirmed outputs; earlier Dec10 execution assertions lacked tool evidence when made, now verified without backdating. SQL Server untested. [Subject evidence](https://github.com/MulikShrikantDattatray14/SQL-Mastery/commit/de60fa3dff0e52d544316b51d556b39ab6ef532d). Block1 25/120 (20.83%); blocks2–5 0%; daily mandatory 25/360 (6.94%), stretch equivalent 25/600 (4.17%); actual focused minutes unlogged. Original assessment average 92.5%, corrective score tracked separately. JOIN teaching 13/16 unchanged. Long-term retention pending. Next R058 delayed independent recall.
