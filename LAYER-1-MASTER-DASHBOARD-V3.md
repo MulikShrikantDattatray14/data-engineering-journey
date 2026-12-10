@@ -1,3 +1,9 @@
+# Day 1 checkpoint — J014-D clarification completed, 2026-12-10
+
+Guided clarification 4/4: employee 4 Senior, employees 5/6 Unclassified, three projected columns. Original J014-C 7.75/10 and J014-D 3.5/5 preserved. Actual Python SQLite 3.46.1 test this turn verified reconstructed query six rows and three columns; changed highest max to 100000 and verified employee 5 Senior. SQL Server untested; no retroactive validation of unrelated prior execution claims. [Subject record](https://github.com/MulikShrikantDattatray14/SQL-Mastery/commit/b20b5368a55b9dd01100d8c48ae4b35f889585ab). Block1 90/120 (75%), daily 90/360 (25%), blocks2–5 zero. Independent average 77.08%; actual focus unlogged; JOIN teaching 13/16 retained pending curriculum reconciliation. Independent retention review proposed Dec11. Next final Block1 review/documentation, then Block2.
+
+---
+
 
 ## J014-D final correction accepted — 2026-12-10
 Learner explicitly corrected employee 4 to Senior after feedback. Final guided clarification 4/4 after correction (initial 3/4); original J014-C 7.75/10 and J014-D 3.5/5 unchanged. Actual container Python SQLite 3.46.1 execution in this turn confirms reconstructed dynamic query returns (1,20000,Junior),(2,30000,Mid-level),(3,50000,Senior),(4,80000,Senior),(5,100000,Unclassified),(6,NULL,Unclassified); updating Senior maximum to 100000 makes employee 5 Senior, other classifications unchanged. SQL Server untested. This execution verifies current results, not earlier execution claims. Immediate corrective objective closed; independent output translation and projection retention remain high priority for proposed Dec11 revision. Block1 90/120 weighted planned minutes complete (75%), day 90/360 (25%), stretch 90/600 (15%); blocks2–5 zero; independent average 77.08%; JOIN teaching 13/16 unchanged; actual focus unlogged. Next final Block1 review and documentation, no further lengthy Range JOIN exercise today. No mastery certification.
