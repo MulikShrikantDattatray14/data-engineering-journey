@@ -1,3 +1,9 @@
+# Day 1 live checkpoint — R058-A corrective recall, 2026-12-10
+
+R058-A conceptual 5/5, submission 4/5; all matching pairs correct, payment headings swapped and I.order_id projection omitted. Actual Python SQLite 3.46.1 execution verified four rows in requested order; SQL Server not tested. [Subject evidence](https://github.com/MulikShrikantDattatray14/SQL-Mastery/commit/f424955956f966caed78b1ad522cc1de05170963). Matching correction passed, exact projection weakness remains for reinforcement; delayed retention pending. R058 objective completed with residual weakness tracked. Block1 35/120 (29.17%), blocks2–5 0%; day 35/360 (9.72%), stretch equivalent 35/600 (5.83%). Original assessment average 88.33%, corrective scores separate. Actual minutes unlogged; JOIN teaching 13/16 unchanged. Next R059 delayed independent recall.
+
+---
+
 # Day 1 live checkpoint — R058 delayed recall, 2026-12-10
 
 R058 independent 8/10; native grains, row counts 5/9 and revenue totals 6500/19500 correct; parent IDs and payment combinations require correction. Actual container SQLite 3.46.1 verified both joins and sums, SQL Server untested. [SQL evidence](https://github.com/MulikShrikantDattatray14/SQL-Mastery/commit/707e794dc804e30fa338b755f4244f88411875a2). Corrective check pending before R059. Block1 25/120 complete (20.83%),35/120 attempted (29.17%); daily 25/360 complete (6.94%),35/360 attempted (9.72%); stretch completed 25/600 (4.17%). Actual focused minutes unlogged. Original assessment average (9.5+9+8)/30=88.33%; JOIN teaching 13/16 unchanged. No new teaching credit. Next short corrective recall.
