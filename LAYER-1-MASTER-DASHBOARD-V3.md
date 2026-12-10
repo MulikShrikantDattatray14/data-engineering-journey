@@ -1,3 +1,9 @@
+# Day 1 checkpoint — J014-D dynamic boundary correction, 2026-12-10
+
+Learner clarified J014-C ambiguity about hardcoding versus dynamic endpoint; original 7.75/10 retained. J014-D 3.5/5 (2.75/3 logic,0.75/2 output): dynamic MAX subquery correct after instruction; complete SELECT absent, predicted 80000 unmatched despite correct predicate, extra columns and raw NULL instead of fallback. Actual container SQLite 3.46.1 executed reconstructed query, six rows with employee 4 Senior, employees 5/6 Unclassified; after raising configured max to 100000 employee 5 Senior. SQL Server untested. [Subject record](https://github.com/MulikShrikantDattatray14/SQL-Mastery/commit/a9bccc749576643218b6ec418f031fc5a2c7e872). Block1 60/120 complete (50%),90/120 attempted (75%); day 60/360 complete (16.67%),90/360 attempted (25%); blocks2–5 zero; independent average 77.08%, JOIN teaching 13/16; actual focus unlogged. Next short output-only clarification then final review; delayed recall proposed Dec11. No mastery certification.
+
+---
+
 # Day 1 checkpoint — J014-C Range JOIN, 2026-12-10
 
 Independent score 7.75/10 (2.75,1.75,2,1.25). All matching pairs, grain, cardinality and LEFT JOIN preservation correct; recurring final inclusive boundary missing, extra SELECT columns, predicted Q4 output omitted. Actual container SQLite 3.46.1 executed four variants: A 9 rows, B 12, submitted 9 with 106 Unclassified/0, corrected 9 with 106 Platinum/20. SQL Server untested. [Subject record](https://github.com/MulikShrikantDattatray14/SQL-Mastery/commit/c3304eb8e0664178b949bf907390643c82024450). Block1 60/120 complete (50%),90/120 attempted (75%); day 60/360 complete (16.67%),90/360 attempted (25%); blocks2–5 zero; independent average 77.08%, JOIN teaching 13/16 unchanged; actual focus unlogged. Next targeted J014-D endpoint and projection correction, then Block1 review; proposed Dec11 delayed revision. No mastery certification.
