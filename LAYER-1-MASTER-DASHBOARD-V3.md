@@ -1,3 +1,9 @@
+# Day 1 — Block 1 closed, 2026-12-10
+
+All six recall objectives and final review completed; independent marks 46.25/60 (77.08%, R056 provisional); corrective results separate, no mastery certification. [Consolidated subject review](https://github.com/MulikShrikantDattatray14/SQL-Mastery/commit/dc95bc0c7003f1b4ec78d74b92c7683a155234c3). Latest J014-D explicit clarification 4/4 supersedes conflicting historical entries, no extra independent credit. Fresh representative SQLite 3.46.1 tests actually executed this turn for all six topics; earlier runtime claims not retrospectively authenticated; SQL Server untested. Proposed Dec11 R056/R059/NOT EXISTS very high, R058/J014 high, R043 Dec17; adaptive spacing thereafter. Block1 120/120 weighted objective minutes (100%), daily 120/360 (33.33%), blocks2–5 zero; actual focused time and Layer1 hours unverified; JOIN teaching 13/16 unchanged pending curriculum reconciliation. Historical mentor source reconciliation/backfill remains pending. Next Block2 advanced JOIN mastery, remaining schedule provisional subject to 9 PM cutoff.
+
+---
+
 # Day 1 checkpoint — J014-D clarification completed, 2026-12-10
 
 Guided clarification 4/4: employee 4 Senior, employees 5/6 Unclassified, three projected columns. Original J014-C 7.75/10 and J014-D 3.5/5 preserved. Actual Python SQLite 3.46.1 test this turn verified reconstructed query six rows and three columns; changed highest max to 100000 and verified employee 5 Senior. SQL Server untested; no retroactive validation of unrelated prior execution claims. [Subject record](https://github.com/MulikShrikantDattatray14/SQL-Mastery/commit/b20b5368a55b9dd01100d8c48ae4b35f889585ab). Block1 90/120 (75%), daily 90/360 (25%), blocks2–5 zero. Independent average 77.08%; actual focus unlogged; JOIN teaching 13/16 retained pending curriculum reconciliation. Independent retention review proposed Dec11. Next final Block1 review/documentation, then Block2.
