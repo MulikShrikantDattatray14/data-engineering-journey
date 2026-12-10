@@ -1,3 +1,9 @@
+# Day 1 checkpoint — NOT EXISTS corrective recall completed, 2026-12-10
+
+Corrective initial 4.5/5, after clarification 5/5; learner explicitly answered NOT EXISTS for employee 1 FALSE after feedback. Original independent 5.5/10 preserved; delayed retention pending, very high priority proposed Dec11. Actual container SQLite 3.46.1 verified all four predicate triples and query membership this turn; SQL Server untested. [Subject evidence](https://github.com/MulikShrikantDattatray14/SQL-Mastery/commit/048291636dbcc05ced4c74e6e667e23fa5b1238c). Block1 60/120 (50%), blocks2–5 zero; daily 60/360 (16.67%), stretch 60/600 (10%); actual focused minutes unlogged. Independent assessment average 77%; JOIN teaching 13/16 unchanged. Next J014-C range JOIN assessment; no new mastery certification.
+
+---
+
 # Day 1 checkpoint — NOT IN vs NOT EXISTS, 2026-12-10
 
 Independent recall 5.5/10 (1.5/3 output,0.5/3 logic,1.5/2 business,2/2 implementation). NOT IN empty correct; NOT EXISTS confused with inner join, predicates inverted; corrected NOT IN filters NULL correctly. Actual container SQLite 3.46.1 verified original A empty, B and corrected A return 102,104,106; SQL Server untested. [Subject evidence](https://github.com/MulikShrikantDattatray14/SQL-Mastery/commit/7acfc696d3b74d91c172c629852f6883defbf357). Very high priority corrective recall before J014-C; proposed Dec11 retention review. Block1 50/120 complete (41.67%),60/120 attempted (50%); daily 50/360 complete (13.89%),60/360 attempted (16.67%); blocks2–5 zero; actual focus unlogged; original assessment average (9.5+9+8+6.5+5.5)/50=77%; JOIN teaching 13/16. No new mastery credit.
