@@ -1,3 +1,9 @@
+# Day 1 checkpoint — R059 correction deferred, 2026-12-10
+
+Learner reports overlooking payment 905. Original 6.5/10 preserved; qualitative conceptual estimate 9/10 not independent evidence. Retest during today's correction slot if feasible, otherwise next active day Dec11. Permit next recall; no mastery certification or extra objective credit. [Subject record](https://github.com/MulikShrikantDattatray14/SQL-Mastery/commit/46bc75ebf32f3567eb262e40f61c09566e4b7127). Block1 35/120 complete (29.17%), 50/120 attempted (41.67%); daily 35/360 complete (9.72%), 50/360 attempted (13.89%); blocks2–5 zero. Original average 82.5%; actual focus unlogged; JOIN teaching 13/16. Next NOT IN vs NOT EXISTS NULL trap.
+
+---
+
 # Day 1 live checkpoint — R059, 2026-12-10
 
 R059 6.5/10; first join correct, missing payment 905 twice, 9 predicted vs 11 actual rows, all three joined metrics understated relative to correct joined totals; source totals and preaggregation strategy correct. Actual SQLite 3.46.1 verified totals 19000/11000/6000 and preaggregated 6000/6000/3000. [Subject evidence](https://github.com/MulikShrikantDattatray14/SQL-Mastery/commit/26c8bd5f9946be110de22f46bf473d95b7495c4b). Corrective check pending; block1 35/120 complete (29.17%), 50/120 attempted (41.67%); daily 35/360 complete (9.72%), 50/360 attempted (13.89%); blocks2–5 zero; actual minutes unlogged. Original average (9.5+9+8+6.5)/40=82.5%. JOIN teaching 13/16 unchanged. Next R059-A.
