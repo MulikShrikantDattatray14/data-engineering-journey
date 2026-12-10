@@ -1,3 +1,9 @@
+# Day 1 checkpoint — J014-C Range JOIN, 2026-12-10
+
+Independent score 7.75/10 (2.75,1.75,2,1.25). All matching pairs, grain, cardinality and LEFT JOIN preservation correct; recurring final inclusive boundary missing, extra SELECT columns, predicted Q4 output omitted. Actual container SQLite 3.46.1 executed four variants: A 9 rows, B 12, submitted 9 with 106 Unclassified/0, corrected 9 with 106 Platinum/20. SQL Server untested. [Subject record](https://github.com/MulikShrikantDattatray14/SQL-Mastery/commit/c3304eb8e0664178b949bf907390643c82024450). Block1 60/120 complete (50%),90/120 attempted (75%); day 60/360 complete (16.67%),90/360 attempted (25%); blocks2–5 zero; independent average 77.08%, JOIN teaching 13/16 unchanged; actual focus unlogged. Next targeted J014-D endpoint and projection correction, then Block1 review; proposed Dec11 delayed revision. No mastery certification.
+
+---
+
 # Day 1 checkpoint — NOT EXISTS corrective recall completed, 2026-12-10
 
 Corrective initial 4.5/5, after clarification 5/5; learner explicitly answered NOT EXISTS for employee 1 FALSE after feedback. Original independent 5.5/10 preserved; delayed retention pending, very high priority proposed Dec11. Actual container SQLite 3.46.1 verified all four predicate triples and query membership this turn; SQL Server untested. [Subject evidence](https://github.com/MulikShrikantDattatray14/SQL-Mastery/commit/048291636dbcc05ced4c74e6e667e23fa5b1238c). Block1 60/120 (50%), blocks2–5 zero; daily 60/360 (16.67%), stretch 60/600 (10%); actual focused minutes unlogged. Independent assessment average 77%; JOIN teaching 13/16 unchanged. Next J014-C range JOIN assessment; no new mastery certification.
