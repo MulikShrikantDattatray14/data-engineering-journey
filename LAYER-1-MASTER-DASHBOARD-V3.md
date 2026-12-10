@@ -1,3 +1,9 @@
+# Day 1 checkpoint — NOT IN vs NOT EXISTS, 2026-12-10
+
+Independent recall 5.5/10 (1.5/3 output,0.5/3 logic,1.5/2 business,2/2 implementation). NOT IN empty correct; NOT EXISTS confused with inner join, predicates inverted; corrected NOT IN filters NULL correctly. Actual container SQLite 3.46.1 verified original A empty, B and corrected A return 102,104,106; SQL Server untested. [Subject evidence](https://github.com/MulikShrikantDattatray14/SQL-Mastery/commit/7acfc696d3b74d91c172c629852f6883defbf357). Very high priority corrective recall before J014-C; proposed Dec11 retention review. Block1 50/120 complete (41.67%),60/120 attempted (50%); daily 50/360 complete (13.89%),60/360 attempted (16.67%); blocks2–5 zero; actual focus unlogged; original assessment average (9.5+9+8+6.5+5.5)/50=77%; JOIN teaching 13/16. No new mastery credit.
+
+---
+
 # Day 1 checkpoint — R059-A completed, 2026-12-10
 
 Learner elected immediate correction. All six matching combinations, source totals 1200 each, joined totals 7200/3600/2400 and factors 6/3/2 correct. Corrective 4.75/5; two extra order ID columns in final projection, conceptual accuracy 100% on this exercise only. Original R059 6.5/10 retained. Actual container SQLite 3.46.1 verified exact query and aggregates this turn; SQL Server untested. [Subject evidence](https://github.com/MulikShrikantDattatray14/SQL-Mastery/commit/76a157bbac64d3f84bb0197612d13aab719a40fe). Block1 50/120 (41.67%), blocks2–5 zero; daily 50/360 (13.89%), stretch 50/600 (8.33%); actual focus unlogged. Original independent average 82.5%; JOIN teaching 13/16 unchanged. Delayed retention and projection reinforcement pending. Next NOT IN vs NOT EXISTS NULL trap.
