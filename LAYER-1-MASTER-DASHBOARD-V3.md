@@ -1,3 +1,9 @@
+# Day 1 checkpoint — R059-A completed, 2026-12-10
+
+Learner elected immediate correction. All six matching combinations, source totals 1200 each, joined totals 7200/3600/2400 and factors 6/3/2 correct. Corrective 4.75/5; two extra order ID columns in final projection, conceptual accuracy 100% on this exercise only. Original R059 6.5/10 retained. Actual container SQLite 3.46.1 verified exact query and aggregates this turn; SQL Server untested. [Subject evidence](https://github.com/MulikShrikantDattatray14/SQL-Mastery/commit/76a157bbac64d3f84bb0197612d13aab719a40fe). Block1 50/120 (41.67%), blocks2–5 zero; daily 50/360 (13.89%), stretch 50/600 (8.33%); actual focus unlogged. Original independent average 82.5%; JOIN teaching 13/16 unchanged. Delayed retention and projection reinforcement pending. Next NOT IN vs NOT EXISTS NULL trap.
+
+---
+
 # Day 1 checkpoint — R059 correction deferred, 2026-12-10
 
 Learner reports overlooking payment 905. Original 6.5/10 preserved; qualitative conceptual estimate 9/10 not independent evidence. Retest during today's correction slot if feasible, otherwise next active day Dec11. Permit next recall; no mastery certification or extra objective credit. [Subject record](https://github.com/MulikShrikantDattatray14/SQL-Mastery/commit/46bc75ebf32f3567eb262e40f61c09566e4b7127). Block1 35/120 complete (29.17%), 50/120 attempted (41.67%); daily 35/360 complete (9.72%), 50/360 attempted (13.89%); blocks2–5 zero. Original average 82.5%; actual focus unlogged; JOIN teaching 13/16. Next NOT IN vs NOT EXISTS NULL trap.
