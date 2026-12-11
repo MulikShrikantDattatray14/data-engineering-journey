@@ -1,4 +1,9 @@
 
+## SQL-F01 closed — 2026-12-11
+First submission 9.5/10, corrective 2/2 after feedback; no independent delayed retention certification. Teaching and immediate assessment complete, no runtime applicable. Evidence https://github.com/MulikShrikantDattatray14/SQL-Mastery/blob/170291e3c4103b279e1fe73f7190659cb48a3ce3/02-Concept-Notes/SQL-F01-Database-Introduction.md. Foundation Block1 20/120 weighted minutes (16.67%), actual time unlogged; F02 next (20 planned). Retention Dec12/14/18/26 Jan10 Feb9 adaptive. JOIN deferred unchanged. Source reconciliation pending; standalone notes at block closure.
+
+---
+
 ## SQL-F01 assessment checkpoint — 2026-12-11
 First submitted conceptual assessment 9.5/10 (3,1,2,2,1.5). Q5 technical workload isolation and pipeline explanation require brief corrective scenario. Closed-book independence not verified; wording overlaps lesson; no allegation of copying. No SQL runtime applicable. Original response and lesson: https://github.com/MulikShrikantDattatray14/SQL-Mastery/blob/9d7d0f2f627c21413f277443868e262d67a466ac/02-Concept-Notes/SQL-F01-Database-Introduction.md. Recall proposed Dec12/14/18/26, Jan10, Feb9 adaptive. New foundational Block1 F01 20/120 planned weighted minutes attempted, closure pending corrective check; actual time unlogged. No full mastery or completion credit yet. Mentor reconciliation pending. Next Q5 corrective then F02. JOIN deferred unchanged. Core motto and sequential strategy retained.
 
