@@ -337,3 +337,9 @@ Technical fresh medium>=90%, selected hard>=80%, delayed recall including day7+,
 
 ## Universal teaching operating standard — 2026-12-13
 Learner approved consistent F03-style teaching for all Layer1 subjects. Read [Layer 1 Teaching Operating Standard](https://github.com/MulikShrikantDattatray14/data-engineering-journey/blob/2665748a9eb170e43c137e58219d52e8ce140dc3/LAYER-1-TEACHING-OPERATING-STANDARD.md) before every session; contains exact expanded motto, lesson template, reference F03 lab inventory, subject adaptations, coverage/evidence record, mastery gates, retention, speed controls and closure checklist. Governing curriculum and sequential progression unchanged; future layers use same method only when unlocked. F03 Q1–Q6 pending; no new credit. Actual learning efficiency and source reconciliation pending.
+
+
+## Third permanent motto statement — 2026-12-13
+Learner-approved addition (wording polished without changing intent):
+**Our objective is to understand the entire Data Engineering Layer 1 so naturally that, through clear visuals, engaging content and hands-on interactions, you can visualize what happens to data, fall in love with learning and attain absolute mastery of Layer 1 Data Engineering.**
+Display this alongside both existing motto statements at every new learning block. Applies to all Layer 1 subjects; preserve complete content, sustainable speed, independent mastery and all existing gates. No curriculum or progress change.
