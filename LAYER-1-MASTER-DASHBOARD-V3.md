@@ -1,4 +1,9 @@
 
+## Mandatory interactive SQL execution simulator — 2026-12-13
+Learner approved simulator for every final SQL submission, after evaluation; no spoilers before final answer unless explicitly requested. Full policy: https://github.com/MulikShrikantDattatray14/SQL-Mastery/blob/0cf0fb941ed09aa47acf14cec23fcea964c12a83/00-Roadmap/Interactive-SQL-Execution-Simulator.md. Interactive stage navigation, dynamic input/output, clause/purpose/transform/counts/learning, dialect-aware logical order, advanced query-block visualization, original vs corrected comparison, actual execution evidence only if performed. Persist reproducible stage records and scores; chat interactivity not automatically stored in GitHub. Current F03 conceptual assessment Q1–Q6 remains pending; no new progress credit. Layer1 SQL exclusively, core motto and mastery gates unchanged.
+
+---
+
 ## Paused session checkpoint — 2026-12-11
 F03 SQL Introduction teaching complete; Q1–Q6 assessment unanswered, no score or completion credit. Lesson and assessment preserved at https://github.com/MulikShrikantDattatray14/SQL-Mastery/blob/d1f1539eb3a1ab38a8fbe6daae20272a1c6b150c/02-Concept-Notes/SQL-F03-SQL-Introduction.md. Resume directly at F03 assessment; F04/F05 and standalone foundation Block1 notes/closure follow. F01 first 9.5/10 corrective 2/2; F02 first 10/10; mean first-submission 97.5%. Foundation Block1 40/120 weighted minutes complete (33.33%), 80 pending (66.67%); F03 15 planned minutes attempted but not credited. Actual focused time unlogged. No new runtime verification; mentor reconciliation and delayed independent retention pending. JOIN deferred unchanged. No parallel subjects; Layer 1 SQL only. Personal pause reason not published. Core motto mandatory at new blocks.
 
