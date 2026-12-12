@@ -54,3 +54,6 @@ One primary subject at a time: SQL → Python → Data Modelling/DBMS → DE fou
 75–90+ additional equivalent days, 450–540+h. Advanced architecture, database/Spark/streaming/distributed internals, security, cost, scale, resilience, specialization and advanced projects/interviews. Complete remaining source concepts and retention evidence. Depth adjusted to role; seniority requires experience.
 
 Total estimate 1620–1950+h; not a deadline. Source reconciliation and atomic priority mapping remain pending. Future layer estimates depend on job and study availability. Active-session progress sync; no implied background work.
+
+## Universal teaching operating standard — 2026-12-13
+Learner approved consistent F03-style teaching for all Layer1 subjects. Read [Layer 1 Teaching Operating Standard](https://github.com/MulikShrikantDattatray14/data-engineering-journey/blob/2665748a9eb170e43c137e58219d52e8ce140dc3/LAYER-1-TEACHING-OPERATING-STANDARD.md) before every session; contains exact expanded motto, lesson template, reference F03 lab inventory, subject adaptations, coverage/evidence record, mastery gates, retention, speed controls and closure checklist. Governing curriculum and sequential progression unchanged; future layers use same method only when unlocked. F03 Q1–Q6 pending; no new credit. Actual learning efficiency and source reconciliation pending.
