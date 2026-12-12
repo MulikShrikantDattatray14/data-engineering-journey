@@ -1,4 +1,9 @@
 
+## Interactive Mastery Academy v1.2 — Foundation First — approved 2026-12-13
+Official universal Layer1 teaching methodology: https://github.com/MulikShrikantDattatray14/data-engineering-journey/blob/d8bfc104b27f0016b3091a783ef00ec0a2e87741/INTERACTIVE-MASTERY-ACADEMY-V1.2-FOUNDATION-FIRST.md. Absolute beginner-first teaching, visual foundations and evidence gate before harder practice, twelve adaptive interactive techniques, M0–M5 evidence and lightweight XP, retention, verified runtime and documentation. No curriculum or layer-gate change; SQL only active; F03 Q1–Q6 pending. Source mentions four blocks and proposed 90%+ thresholds; preserve existing three mandatory/two optional and approved assessment gates pending explicit reconciliation. New adaptive revision defaults immediate/end-day/1/3/7/14/30, preserve existing day15/60 obligations. No learning credit.
+
+---
+
 ## Learner-approved interactive learning method — 2026-12-13
 SQL interactive execution simulator demonstration approved and locked as mandatory after final SQL submissions. SQL policy: https://github.com/MulikShrikantDattatray14/SQL-Mastery/blob/5d4bb9d8302df9e7d8d2fe221d1cf3b0aeef1157/00-Roadmap/Interactive-SQL-Execution-Simulator.md. Learner explicitly extends this interactive method to Python when Python becomes active; Python-specific design: https://github.com/MulikShrikantDattatray14/Python-Mastery/blob/3cd4d3fd86a59da2b18beecd64fa17850f16bbb1/00-Roadmap/Interactive-Python-Execution-Simulator.md. Python remains deferred until SQL mastery; no parallel study. Interactive stages and state changes, original vs corrected code, real execution only when performed, labelled simulations, reproducible GitHub evidence. No new learning credit. Current SQL-F03 Q1–Q6 checkpoint unchanged; foundation Block1 40/120 weighted planned minutes complete, actual time unlogged. Chat UI not automatically exported. Core motto and all layer gates retained.
 
