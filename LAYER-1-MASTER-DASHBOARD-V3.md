@@ -1,4 +1,9 @@
 
+## Learner-approved interactive learning method — 2026-12-13
+SQL interactive execution simulator demonstration approved and locked as mandatory after final SQL submissions. SQL policy: https://github.com/MulikShrikantDattatray14/SQL-Mastery/blob/5d4bb9d8302df9e7d8d2fe221d1cf3b0aeef1157/00-Roadmap/Interactive-SQL-Execution-Simulator.md. Learner explicitly extends this interactive method to Python when Python becomes active; Python-specific design: https://github.com/MulikShrikantDattatray14/Python-Mastery/blob/3cd4d3fd86a59da2b18beecd64fa17850f16bbb1/00-Roadmap/Interactive-Python-Execution-Simulator.md. Python remains deferred until SQL mastery; no parallel study. Interactive stages and state changes, original vs corrected code, real execution only when performed, labelled simulations, reproducible GitHub evidence. No new learning credit. Current SQL-F03 Q1–Q6 checkpoint unchanged; foundation Block1 40/120 weighted planned minutes complete, actual time unlogged. Chat UI not automatically exported. Core motto and all layer gates retained.
+
+---
+
 ## Mandatory interactive SQL execution simulator — 2026-12-13
 Learner approved simulator for every final SQL submission, after evaluation; no spoilers before final answer unless explicitly requested. Full policy: https://github.com/MulikShrikantDattatray14/SQL-Mastery/blob/0cf0fb941ed09aa47acf14cec23fcea964c12a83/00-Roadmap/Interactive-SQL-Execution-Simulator.md. Interactive stage navigation, dynamic input/output, clause/purpose/transform/counts/learning, dialect-aware logical order, advanced query-block visualization, original vs corrected comparison, actual execution evidence only if performed. Persist reproducible stage records and scores; chat interactivity not automatically stored in GitHub. Current F03 conceptual assessment Q1–Q6 remains pending; no new progress credit. Layer1 SQL exclusively, core motto and mastery gates unchanged.
 
