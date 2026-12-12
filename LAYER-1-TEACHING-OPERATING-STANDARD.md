@@ -40,3 +40,9 @@ Status: not started / taught / foundation verified / practice verified / retenti
 SQL exclusively active. F01 9.5/10 (corrective 2/2), F02 10/10; mean first assessment 97.5%, not mastery percentage. F03 retaught, learner approved presentation; Q1–Q6 unanswered. Foundation Block1 40/120 weighted minutes, 33.33% complete, 80 pending. Actual time unlogged, delayed retention and mentor reconciliation pending. No new progress/XP from documentation. Deferred JOIN work remains at natural curriculum position. Earlier records preserved.
 ## Change governance
 Central v1.2 and this operating standard are the source of truth for teaching methodology; approved subject curricula govern content. Preserve historical records. Any proposed change to curriculum, sequence, mastery gates or mandatory resources requires explicit learner approval. Operational choices in this companion are coach-derived implementations of the approved methodology; adapt teaching format without altering content or standards.
+
+
+## Third permanent motto statement — 2026-12-13
+Learner-approved addition (wording polished without changing intent):
+**Our objective is to understand the entire Data Engineering Layer 1 so naturally that, through clear visuals, engaging content and hands-on interactions, you can visualize what happens to data, fall in love with learning and attain absolute mastery of Layer 1 Data Engineering.**
+Display this alongside both existing motto statements at every new learning block. Applies to all Layer 1 subjects; preserve complete content, sustainable speed, independent mastery and all existing gates. No curriculum or progress change.
