@@ -391,3 +391,7 @@ Actual runtime provenance correction: in this turn a container Python sqlite3 in
 
 ## F04 Concept 01 guided closure — 2026-12-14
 [Concept notes and original answer](https://github.com/MulikShrikantDattatray14/SQL-Mastery/blob/997070b43a5971efae6d7b46d987f69338a19ec4/02-Concept-Notes/SQL-F04-SQL-Command-Categories.md). First attempt reported 5/5; all five submitted classifications correct, final 5/5. Guided pass, no runtime or correction required. Next F04 Concept 02 DDL. F04 teaching 12.5%, official Block1 33.33%, illustrative 47.92%; actual time unlogged. F03 correction deferred, original 8/10 preserved. Recall categories and vendor nuance. No new independent credit; retention and mentor mapping pending.
+
+
+## F04 C02 guided closure — 2026-12-14
+[DDL assessment and original answer](https://github.com/MulikShrikantDattatray14/SQL-Mastery/blob/4ebb6211f4edef8af58c7b16359f2001f6871d29/02-Concept-Notes/SQL-F04-SQL-Command-Categories.md). Observed quiz 5/7 first, 7/7 final, specific first mistakes unknown; teach-back 8.5/10. CREATE applies to objects, TRUNCATE specified table not database; cumulative assessment to verify terminology. Guided pass, no independent credit, simulations only. Next C03 DML. F04 teaching 25%; official Block1 33.33%, illustrative 50%, actual time unlogged. F03 dialect correction deferred (8/10 original), retention and mentor mapping pending. Mandatory concept gate applies.
