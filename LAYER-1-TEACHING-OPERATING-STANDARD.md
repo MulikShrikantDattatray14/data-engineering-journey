@@ -73,3 +73,8 @@ Learner approves the five demonstrated sample laboratories as reference examples
 
 ## Mandatory concept completion gate — 2026-12-14
 [Locked five-level tracking protocol](https://github.com/MulikShrikantDattatray14/data-engineering-journey/blob/378e89d2401dce5a439c34729700d0b59526f538/LAYER-1-GITHUB-TRACKING-PROTOCOL.md). Before advancing from every concept, save assessment evidence and pending gaps to relevant subject records, revision queue as applicable and central dashboard; verify exact commit-ref readback. No learner reminder required. On failure disclose unsynced status and do not silently advance. Applies to all Layer1 subjects. Existing mastery gates unchanged.
+
+
+## Accelerated Mastery V2.0 — approved 2026-12-15
+Teaching cadence updated: adaptive visual-first clusters, microchecks, integrated evidence, selective gamification, staged M0–M5, time-boxed study sessions distinct from curriculum milestones. All five mottos, curriculum, assessment and Layer2 gates unchanged.
+[Canonical approved V2 policy](https://github.com/MulikShrikantDattatray14/data-engineering-journey/blob/d7505bb76eaf439a9f2850dd3d9fd01f1e57f683/LAYER-1-ACCELERATED-MASTERY-SYSTEM-V2.md).
