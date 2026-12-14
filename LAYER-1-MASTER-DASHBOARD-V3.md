@@ -403,3 +403,7 @@ Actual runtime provenance correction: in this turn a container Python sqlite3 in
 
 ## F04 C04 guided closure — 2026-12-14
 [Original answer and evidence](https://github.com/MulikShrikantDattatray14/SQL-Mastery/blob/bad586bee6cc0c9c6f5f7d7b5b78858a18fef513/02-Concept-Notes/SQL-F04-SQL-Command-Categories.md). Observed first/final 6/6, teach-back 10/10 (partly repeats lesson wording). Guided pass only; simulation, no actual runtime. Next C05 DCL. F04 teaching 50%, official Block1 33.33%, illustrative 54.17%, time unlogged. Recall DQL vs DML, INSERT SELECT. F03 correction deferred, original 8/10; delayed retention and mentor mapping pending.
+
+
+## F04 C05 guided closure — 2026-12-14
+[Original answer and evidence](https://github.com/MulikShrikantDattatray14/SQL-Mastery/blob/a29890ea6519cf76773f5c85ca1cceb7ab25b196/02-Concept-Notes/SQL-F04-SQL-Command-Categories.md). Observed quiz first/final 6/6, teach-back 10/10. No correction needed; REVOKE may leave inherited access. Guided pass only; simulation, no actual runtime. Next C06 TCL. F04 teaching 62.5%, official Block1 33.33%, illustrative 56.25%, time unlogged. Recall least privilege and effective permissions. F03 correction deferred, original 8/10; delayed retention and mentor mapping pending.
