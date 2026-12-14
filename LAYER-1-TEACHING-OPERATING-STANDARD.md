@@ -78,3 +78,7 @@ Learner approves the five demonstrated sample laboratories as reference examples
 ## Accelerated Mastery V2.0 — approved 2026-12-15
 Teaching cadence updated: adaptive visual-first clusters, microchecks, integrated evidence, selective gamification, staged M0–M5, time-boxed study sessions distinct from curriculum milestones. All five mottos, curriculum, assessment and Layer2 gates unchanged.
 [Canonical approved V2 policy](https://github.com/MulikShrikantDattatray14/data-engineering-journey/blob/d7505bb76eaf439a9f2850dd3d9fd01f1e57f683/LAYER-1-ACCELERATED-MASTERY-SYSTEM-V2.md).
+
+
+## Career-first adaptive operation — 2026-12-15
+Learner confirms Motto 01 highest strategic priority while all five remain unchanged and binding. Adopt V2 operational improvements now; future evidence-based adjustments permitted only if complete coverage, technical depth, visual-first enjoyable beginner teaching and all mastery gates preserved. Start with compact F04 C07 assessment; C08 integrated mission, independent F04, then F05 clusters. First three actual study sessions are measured pilot; do not infer time or completion. See canonical V2 implementation addendum.
